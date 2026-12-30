@@ -1,172 +1,323 @@
-# Protocole Pré-enregistré OSF / Stage 1 Registered Report — Étude 1 Critique (CARTOGRAFFECT v3.0 : V2 → V3)
+# Protocole Pré-enregistré OSF / Stage 1 Registered Report — Étude 1 Critique (CARTOGRAFFECT v3.1.0 : V2 → V3)
 
-**Titre complet :** *Testing the Geometry of Core Affect: Instrumental Controllability, Allostatic Mobilization, Minkowski Capacity Norm ($L_1$ vs $L_2$), Rolls’ $2 \times 2$ Contingencies, and Contralateral Antagonism in a Cross-Linguistic Study ($N \ge 600$)*  
+**Titre complet :** *Testing the Geometry of Core Affect: Instrumental Controllability, Radial Attentional Engagement vs Allostatic Mobilization, Discriminant Validity ($X$ vs $V$), Minkowski Capacity Norm ($L_1$ vs $L_2$), Rolls' $2 \times 2$ Contingencies, Contralateral Antagonism, Risky Lexicographic Valence (P4-b), and Instrumental Mediation (P5a/P5b) in a Cross-Linguistic Study ($N \ge 600$)*  
 **Type de manuscrit :** Stage 1 Registered Report (pré-enregistrement OSF avant toute collecte humaine)  
 **Auteur :** Manuel Cabelguen, Ph. D. (`manuelcabelguen@gmail.com`)  
-**Référentiel théorique & formel :** CARTOGRAFFECT `v3.0.0` (`docs/01-Article_Cartograffect.md`, `DECISIONS_V3.md`, `FORMAL_AUDIT_PACK.md`, commit de référence `66d9a0d`)  
-**Dépôts & Identifiants :** OSF [`https://osf.io/z89sg`](https://osf.io/z89sg) · GitHub `manuelcabelguen-jpg/CARTOGRAFFECT` · Zenodo Article [`10.5281/zenodo.24022794`](https://doi.org/10.5281/zenodo.24022794) (v3.0.0 : [`10.5281/zenodo.25551357`](https://doi.org/10.5281/zenodo.25551357)) · Zenodo Code [`10.5281/zenodo.23833938`](https://doi.org/10.5281/zenodo.23833938) · CIPO / OPIC `1233199`  
-**Licences (séparation physique FAIR4RS / OSI) :** Protocole & textes sous **`CC-BY-4.0`** (`LICENSE-CC-BY-4.0.md`) · Pipeline analytique `protocols/study1_analysis_pipeline.py` sous **`AGPL-3.0-or-later`** (`LICENSE`)  
-**Statut épistémique :** **Stage 1 pré-collecte (`V3 = 0` donnée humaine collectée à ce jour)**. Les seules vérifications exécutées avant gel OSF sont des tests de cohérence interne (`synthetic_identifiability_check` dans `extensions/in_silico/results/v3_identifiability_report.json` et `pilot_pipeline_dry_run` dans `protocols/study1_analysis_pipeline.py`), qui ne constituent **aucune validation empirique ni clinique**.
+**Référentiel théorique & formel :** Compendium logiciel **`v3.1.0`** (`Cartograffect/` : 8 modules normatifs Lean 4 à **`162` théorèmes substantiels / `183` déclarations exportées**, `87/183` mobilisant `Classical.choice`, `0 sorry`, `0 native_decide` ; extensions vérifiées `PredictiveEngineCanonical.lean` [`21`], `AllostaticKinetics.lean` [`15`], `TaxonomyVoieB246.lean` [`26`] ; tag historique `v3.0.1` figé à `148/169` ; prépublication clinique Strate 3a sanctuarisée en `v3.0.0`).  
+**Dépôts & Identifiants :** OSF [`https://osf.io/z89sg`](https://osf.io/z89sg) · GitHub `manuelcabelguen-jpg/CARTOGRAFFECT` · Zenodo Article [`10.5281/zenodo.24022794`](https://doi.org/10.5281/zenodo.24022794) (`v3.0.0` : [`10.5281/zenodo.25551357`](https://doi.org/10.5281/zenodo.25551357)) · Zenodo Code [`10.5281/zenodo.23833938`](https://doi.org/10.5281/zenodo.23833938) · CIPO / OPIC `1233199`  
+**Licences (séparation physique FAIR4RS / OSI, 0 clause NC) :** Protocole, vignettes et textes sous **`CC-BY-4.0`** (`LICENSE-CC-BY-4.0.md`) · Pipeline analytique `protocols/study1_analysis_pipeline.py` et tests sous **`AGPL-3.0-or-later`** (`LICENSE`)  
+**Statut épistémique :** **Stage 1 pré-collecte (`V3 = 0` donnée humaine collectée à ce jour)**. Les vérifications exécutées avant gel OSF sont strictement synthétiques (`synthetic_identifiability_check` et `pilot_pipeline_dry_run` dans `protocols/study1_analysis_pipeline.py`), et les vignettes bilingues de la section 8 portent le statut **`PENDING_AUTHOR_CLINICAL_VALIDATION_BEFORE_OSF_FREEZE`**.
 
 ---
 
-## 1. Positionnement dans le Programme Empirique V2 → V3
+## 1. Positionnement dans le Programme Empirique V2 → V3 *(harmonisé Étude 1 vs Étude 2)*
 
-CARTOGRAFFECT `v3.0.0` repose sur un noyau formel certifié mécaniquement en Lean 4 (**8 modules normatifs, 148 théorèmes substantiels / 169 déclarations exportées, 8 théorèmes piliers, 0 `sorryAx`, 0 `native_decide`**) dont la cohérence déductive interne ne préjuge en rien de sa validité empirique (`V3 = 0`). Le programme empirique V2 → V3 se déploie en **trois études séquentielles à portes bloquantes** :
+CARTOGRAFFECT `v3.1.0` repose sur un noyau formel certifié mécaniquement en Lean 4 (**8 modules normatifs, `162/183`, `87/183` `Classical.choice`, `0 sorry`, `0 native_decide`**) complété par trois extensions formelles vérifiées (`PredictiveEngineCanonical.lean`, `AllostaticKinetics.lean` Option A2-β, `TaxonomyVoieB246.lean` chaîne `11 ⊂ 86 ⊂ 246`), dont la cohérence déductive ne préjuge en rien de sa validité empirique (`V3 = 0`). Le programme empirique V2 → V3 se déploie en **trois études séquentielles à portes bloquantes** :
 
-1. **Étude 1 (présent Stage 1 Registered Report — Porte structurale critique, $N \ge 600$, cohortes FR + EN) :** Soumet à falsification sévère l'architecture statique et géométrique de `v3.0.0` (Option 1A, surface remplie $|x| + |y| \le R(Z)$, exposant libre $p$ sur la frontière de capacité $A = 1$, bijection $2 \times 2$ de Rolls sur $Z = 2$ et loi contralatérale des 8 paires conjuguées du Tableau 1b). **Si l'Étude 1 réfute un postulat architectural central (notamment la norme $L_1$ ou le découplage $Y/A$), le modèle est formellement révisé ou abandonné avant tout passage aux Études 2 et 3.**
-2. **Étude 2 (Comportementale & psychophysiologique en laboratoire — post-Étude 1) :** Tâche comportementale orthogonale $2 \times 2$ (Volatilité × Contrôlabilité) couplée à la conductance cutanée (SCR) et à la variabilité de la fréquence cardiaque (HRV) testant l'estimation individuelle des 5 paramètres orthogonalisés $(\rho, p, \gamma_A, \chi, \beta)$ (dont l'identifiabilité préalable sous bruit ordinal réaliste a été vérifiée par `synthetic_identifiability_check` : $\min r = 0{,}926$, $\max |r_{\text{off-diag}}| = 0{,}174 < 0{,}35$), la règle lexicographique P4 (notamment le quadrant risqué $(+X\text{ faible}, -Y\text{ fort})$) et la médiation instrumentale P5 (`Peur → Colère` vs `Peur → Dégoût` contre l'hypothèse rivale `Peur → Tristesse`).
-3. **Étude 3 (EMA écologique sur 14 jours — post-Étude 2) :** Séries temporelles intensives en vie quotidienne testant la prédiction P2 (instabilité axiale asymétrique Option 3b restreinte à `Peur` et `Tristesse`, avec normalisation exacte par probabilité marginale d'occupation ; `Joie` et `Courage` relaxant vers `Veille`) et P3 (persistance croissante et moindre révision le long de la profondeur continue $Z \in [0, 5]$).
-
----
-
-## 2. Hypothèses Sévères et Critères Numériques de Réfutation *a priori*
-
-Aucune clause d'immunisation *ad hoc* n'est admise : **aucun sous-ensemble de stimuli ou de participants ne peut être exclu *post hoc*** au motif de « conditions non concurrentes » ou d'« incompatibilité lexicale ». Chaque test confronte CARTOGRAFFECT `v3.0.0` à des modèles rivaux explicites par **Facteurs de Bayes ($\text{BF}_{10} > 10$ pour corroboration ; $\text{BF}_{01} > 10$ pour réfutation)** et par **comparaison prédictive hors-échantillon (PSIS-LOO-CV et WAIC, seuil $|\Delta\text{ELPD}_{\text{LOO}}| > 2\,\text{SE}$)**.
-
-### 2.1. Test 1A — Validité de construit de $Y$, orthogonalité de la mobilisation allostatique transversale $A$ et structure radiale du Tableau 1b ($Z = 2..5$)
-
-- **Objet théorique :** Option 1A (`DECISIONS_V3.md` §1, Option A1 `v3.0.0`) — `Y` mesure **exclusivement la contrôlabilité instrumentale perçue**, découplée de l'activation vécue / mobilisation allostatique transversale (représentée en `v3.0.0` par le paramètre scalaire interne `allostaticMobilization : Nat`, sans coordonnée spatiale ni canal formel externe supplémentaire ; dérivation cinétique différée à Option A2 `v3.1`), et chaque strate $Z \in \{2, 3, 4, 5\}$ déploie une **surface remplie** $|x| + |y| \le R(Z)$ structurée radialement entre **périmètre** ($A$ élevé, frontière de capacité $A = 1$) et **surface intérieure** ($A$ modéré/bas, $A < 1$).
-- **Matériel en aveugle :** Évaluation en aveugle des jalons du **Tableau 1b** ($Z = 2..5$ : les 8 prototypes canoniques + centre `Anticipation` en $Z = 2$, ainsi que les paires Périmètre $A$ haut / Surface intérieure $A$ bas couvrant les **17 sous-secteurs fonctionnels** sur $Z = 3, 4, 5$, présentés en ordre aléatoire sans aucune coordonnée ni étiquette théorique) sur quatre échelles validées indépendantes :
-  1. **Orientation épistémique / révisabilité (`X`)** : *« Dans cet état, dans quelle mesure la personne sent-elle pouvoir intégrer ou réviser sa compréhension de la situation face à ce qui arrive ? »* (échelle visuelle analogique continue VAS `-100` à `+100`, ancrée *Totalement bloqué / irrévisable* à *Totalement ouvert / révisable* ; convertie sur `[-1, +1]`).
-  2. **Contrôlabilité instrumentale stricte (`Y`)** : *« Dans cet état, dans quelle mesure la personne sent-elle disposer d'une capacité concrète d'agir pour modifier la situation ? »* (VAS `-100` à `+100`, *Aucune prise d'action / limite objective* à *Pleine prise d'action instrumentale*).
-  3. **Mobilisation allostatique / activation perçue (`A`)** : *« Dans cet état, quelle est l'intensité de la mobilisation physiologique et corporelle (rythme cardiaque, tension musculaire, urgence viscérale) ? »* (VAS `0` à `100`, *Repos corporel minimal* à *Mobilisation maximale*).
-  4. **Tonalité hédonique / valence (`V`)** : *« Dans cet état, le vécu est-il globalement désagréable ou agréable ? »* (VAS `-100` à `+100`), permettant en outre un contrôle secondaire de la priorité hédonique P4 sur $(X > 0, Y < 0)$.
-- **Prédictions directionnelles ($H_1$) :**
-  - **1A-i (Dissociation instrumentale sur $Y$) :** Les états aversifs à faible contrôle perçu (`Angoisse`, `Terreur`, `Honte`, `Désespoir`, `Alarme`, `Aversion`, `Dégoût`, `Frayeur`) obtiennent un score `Y` strictement inférieur aux états d'opposition agentique (`Colère`, `Frustration`, `Hostilité`, `Révolte`, `Exaspération`, `Rage`, `Indignation`), avec $d_z \ge 0{,}50$, IC 95 % excluant `0` et $\text{BF}_{10} > 10$ dans chacune des cohortes FR et EN.
-  - **1A-ii (Gradient radial Périmètre vs Intérieur sur $A$) :** Sur $Z \in \{3, 4, 5\}$, les jalons de périmètre ($A$ haut) dépassent significativement leurs homologues de surface intérieure ($A$ bas) sur l'échelle $A$ ($d_z \ge 0{,}40$, $\text{BF}_{10} > 10$) et le modèle **surface remplie 3 canaux** $(X, Y, A)$ surpasse le modèle **anneau plat 2D** sans modulation radiale $A$ ($\Delta\text{ELPD}_{\text{LOO}} > 2\,\text{SE}$).
-  - **1A-iii (Orthogonalité de $Y$ et $A$) :** La corrélation empirique globale $|r(Y, A)|$ (au niveau essai et au niveau centroïdes d'items) demeure strictement inférieure au seuil de colinéarité $0{,}70$ (cible $|r| < 0{,}40$), et la représentation 3 canaux $(X, Y, A)$ surpasse le modèle bidimensionnel Valence–Activation de Russell (1980) en LOO-CV / WAIC.
-  - **1A-iv (Symétrie sémantique sur $Y-$) :** Les états d'accommodation positive face à une limite objective d'action (`Calme`, `Acceptation`, `Lâcher-prise`, `Patience`, `Stoïcisme`) obtiennent un score `Y` inférieur aux états de maîtrise/sécurité (`Joie`, `Fierté`, `Sécurité`, `Plénitude`, `Sérénité`), tout en conservant une valence nette positive ($V > 0$).
-- **Critères explicites de RÉFUTATION de 1A (aucune clause d'échappement) :**
-  Le Test 1A est déclaré **RÉFUTÉ** si **l'une quelconque** des conditions suivantes survient :
-  1. $d_z(\text{Opposition agentique} - \text{Aversif faible contrôle sur } Y) < 0{,}30$ **OU** IC 95 % incluant `0` **OU** $\text{BF}_{01} > 10$ ;
-  2. $d_z(\text{Périmètre} - \text{Intérieur sur } A) < 0{,}20$ **OU** $\text{BF}_{01} > 10$ **OU** victoire de l'anneau plat en LOO-CV ($\Delta\text{ELPD}_{\text{LOO}} < -2\,\text{SE}$) ;
-  3. $|r(Y, A)| > 0{,}70$ (au niveau essai ou centroïdes d'items) **OU** victoire du modèle 2D Valence–Activation $(V, A)$ en LOO-CV / WAIC.
+1. **Étude 1 (présent Stage 1 Registered Report — Porte structurale & situationnelle critique, $N_{\text{analysable}} \ge 600$, cohortes FR + EN) :** Soumet à falsification sévère l'architecture statique, géométrique, psychométrique et situationnelle de `v3.1.0` via **cinq tests bloquants** :
+   - **Test 1A** : validité de construit de `Y` (Option 1A), distinction engagement attentionnel radial $r_1$ vs mobilisation allostatique transversale $A$ (**Arbitrage 2A**), comparaison aux modèles rivaux (`Russell 2D`, **`PAD 3D (V, A, D)`** avec échelle Dominance dédiée + ablation imbriquée **`(V, A, Y)`**, `Valence 1D`), symétrie accommodation vs maîtrise (`1A-iv`) et validité discriminante **`X` vs `V` par `HTMT < 0,85`** (**Arbitrage 3A**) ;
+   - **Test 1B** : exposant libre $p$ sur la frontière de capacité $r_1 = 1$ (**`Calme (+1, −1, 2)` inclus**) contre $M_{L_2}$ et $M_{\text{free}}$ + $\text{Corr}(|X|, |Y|) < 0$ (P1) ;
+   - **Test 1C** : bijection `2 × 2` de Rolls (`Z = 2`) confrontée au **mapping original de Rolls (2005, 2014, 2025)**, à `Valence 1D`, `Russell 2D` et `PAD 3D`, et loi contralatérale `L1–L4` (`25` paires uniques sans pseudoréplication FR+EN) contre l'inversion centrale pure `(-X, -Y)` ;
+   - **Test 1D (rapatriement situationnel de P4-b)** : prédiction risquée `(+X faible, −Y fort)` à valence nette strictement positive (`V > 0`) confrontée au modèle additif ;
+   - **Test 1E (rapatriement situationnel de P5a / P5b)** : médiation instrumentale depuis `Peur (−2, 0, 2)` séparant explicitement **`P5a` (`Peur + Y↑ → Colère`)** et **`P5b` (`Peur + Y↓` à `-X` constant → `Dégoût` contre l'hypothèse rivale `Tristesse / Impuissance`)**.
+   *Tout verdict `REFUTED` sur l'un quelconque des tests 1A–1E déclenche la révision ou l'abandon formel du postulat concerné avant tout passage aux Études 2 et 3.*
+2. **Étude 2 (Comportementale & psychophysiologique en laboratoire — post-Étude 1) :** Tâche comportementale dynamique orthogonale `2 × 2` (Volatilité × Contrôlabilité) couplée à la conductance cutanée (SCR) et à la variabilité de fréquence cardiaque (HRV), estimant les paramètres individuels $(\rho, p, \gamma_A, \chi, \beta)$ et la cinétique bi-échelle Option A2-β $(M_t, L_t)$, testant le volet **dynamique** de P4-a (chute brutale d'incertitude sur perte irrévocable non révisable) ainsi que la **réplication comportementale** en temps réel de P4-b et P5a/P5b.
+3. **Étude 3 (EMA écologique sur 14 jours — post-Étude 2) :** Séries temporelles intensives en vie quotidienne sur `CANON86` testant P2 (instabilité axiale asymétrique Option 3b restreinte à `Peur` et `Tristesse`, normalisation exacte par probabilité marginale d'occupation ; `Joie` et `Courage` relaxant vers `Veille`) et P3 (persistance accrue et moindre révision le long de la profondeur continue $Z \in [0, 5]$).
 
 ---
 
-### 2.2. Test 1B — Estimation bayésienne libre de l'exposant $p$ sur la frontière de capacité ($A = 1$) dans $|X|^p + |Y|^p = R^p$ (Prédiction P1)
+## 2. Hypothèses Sévères, Arbitrages `1A–3A` et Critères de Réfutation *a priori*
 
-- **Objet théorique :** Postulat géométrique heuristique $L_1$ sur la frontière de capacité ($A = 1$, $|X| + |Y| = R(Z)$ ; `docs/01-Article_Cartograffect.md` §5.2 & §8.2 P1).
-- **Sauvegarde psychométrique pré-enregistrée contre l'artefact de plafond :** Comme l'a mis en évidence le `pilot_pipeline_dry_run` avant collecte, une échelle ordinale grossière 1–7 provoque une compression asymétrique par troncature plafond aux pôles axiaux (qui biaiserait artificiellement $\hat{p}$ vers le haut). En conséquence, l'Étude 1 recueille $(X, Y)$ sur des **échelles visuelles analogiques continues (VAS `-100` à `+100`, pas `1`)** à ancrages extrêmes gradués, et les analyses de sensibilité incluent un modèle probit ordonné latent afin de neutraliser tout biais de bord.
-- **Modèles confrontés sur les mêmes observations frontières ($A$ haut / périmètre, $Z \in \{2, 3, 4, 5\}$) :**
-  Exprimé sur le rayon euclidien observable $r_2(\theta_i) = \sqrt{X_i^2 + Y_i^2}$ en fonction de l'angle polaire $\theta_i = \arctan(|Y_i|/|X_i|)$ (garantissant des vraisemblances strictement comparables sur la même variable cible) :
-  1. **$M_{L_p}$ (Estimation libre hiérarchique de $p$) :** $r_2(\theta_i) = R / \big(|\cos\theta_i|^p + |\sin\theta_i|^p\big)^{1/p} + \varepsilon_i$, avec prior symétrique faiblement informatif centré à mi-chemin géométrique entre $L_1$ et $L_2$ : $\log p \sim \mathcal{N}(\log\sqrt{2},\, 0{,}45^2)$ tronqué à $p \in [0{,}55, 3{,}20]$.
-  2. **$M_{L_1}$ (CARTOGRAFFECT, $p = 1$) :** Budget additif linéaire $|X| + |Y| = R$ (contraction diagonale $r_2(\pi/4) = 0{,}707 R$).
-  3. **$M_{L_2}$ (Circomplexe euclidien de Russell, 1980, $p = 2$) :** Rayon constant $X^2 + Y^2 = R^2$ ($r_2(\pi/4) = 1{,}000 R$).
-  4. **$M_{\text{free}}$ (Absence de contrainte budgétaire radiale / axes indépendants ou coopératifs) :** $r_2(\theta_i) = b_0 + b_1 \sin(2\theta_i) + \varepsilon_i$ sous $b_1 \ge 0$ (couvrant le cercle $b_1 = 0$ et la boîte indépendante $L_\infty$ à $b_1 > 0$ où $|X|$ et $|Y|$ co-varient librement sans goulot d'étranglement).
-- **Critères explicites d'ABANDON de la métrique $L_1$ (aucune clause d'immunisation) :**
-  La métrique en losange $L_1$ est **explicitement abandonnée et déclarée RÉFUTÉE** si **l'une quelconque** des conditions suivantes est vérifiée :
-  1. La moyenne a posteriori de l'exposant libre satisfait **$\hat{p} \ge 1{,}70$** (ou l'ICr 95 % exclut $1{,}0$ au profit de valeurs $\ge 1{,}70$) ;
-  2. Le modèle euclidien $M_{L_2}$ ($p = 2$) ou le modèle sans contrainte budgétaire $M_{\text{free}}$ l'emporte en **LOO-CV / WAIC** ($\text{ELPD}_{L_2} - \text{ELPD}_{L_1} > 2\,\text{SE}$ ou $\text{ELPD}_{\text{free}} - \text{ELPD}_{L_1} > 2\,\text{SE}$) ;
-  3. Le Facteur de Bayes favorise un modèle rival avec **$\text{BF}_{01}(L_2 \text{ vs } L_1) > 10$** ou **$\text{BF}_{01}(M_{\text{free}} \text{ vs } L_1) > 10$** ;
-  4. La corrélation frontière $\text{Corr}(|X|, |Y| \mid A\text{ haut})$ est positive ou nulle ($\ge 0$).
-- **Critère de corroboration de $L_1$ :** $\hat{p} \in [0{,}80, 1{,}35]$ (ICr 95 % excluant $1{,}70$ et $2{,}00$), $\text{BF}_{10}(L_1 \text{ vs } L_2) > 10$, $\text{BF}_{10}(L_1 \text{ vs } M_{\text{free}}) > 10$, et victoire de $M_{L_1}$ en LOO-CV ($\Delta\text{ELPD} > 2\,\text{SE}$) contre les deux rivaux.
+Aucune clause d'immunisation *ad hoc* n'est admise : **aucun sous-ensemble de stimuli ou de participants ne peut être exclu *post hoc***. Chaque modèle hiérarchique est ajusté en **NumPyro + JAX** et évalué par **vrai PSIS-LOO hors-échantillon (Leave-One-Participant-Out via `arviz.loo`, diagnostic obligatoire $\max \hat{k} < 0,7$)**, `arviz.compare` (stacking weights) et **Facteurs de Bayes exacts** (JZS pour contrastes appariés/univariés, Beta-Binomial directionnel pour cellules catégorielles, **Bridge Sampling** de Meng & Wong, 1996 pour les modèles gaussiens hiérarchiques — **zéro BIC naïf**).
+
+> **Note de désambiguïsation 3A révisée (Lot 4 — portée transversale de la rigidité) :** Les intitulés **`Attente Certaine (A+)`** et **`Attente Incertaine (A−)`** sont conservés sur toutes les strates. Dans son fonctionnement ajusté, **`Attente Certaine (A+)`** désigne une **sécurité épistémique autorisant la révision** du modèle génératif face aux écarts de prédiction ; la **rigidité demeure transversale** et peut tout aussi bien verrouiller `A−` dans le refus de mise à jour que dévoyer `A+` en **croyance aveugle** ou en **révision défensive** (banalisation ou évitement expérientiel visant l'apaisement immédiat plutôt que l'exactitude épistémique ; Hayes et al., 1996 ; Sykes & Matza, 1957).
+
+### 2.1. Test 1A — Validité de construit de `Y`, découplage `r₁` vs `A` (`2A`), modèles rivaux (`Russell 2D`, `PAD 3D`, `Valence 1D`), `1A-iv` et `HTMT` (`3A`)
+
+- **Matériel aligné `1A` (`110` repères `Z = 2..5` issus de `Cartograffect/TaxonomyVoieB246.lean` & Tableau 1b) :**
+  - `4` centres opérateurs (`Anticipation`, `Émoi`, `Réserve`, `Recul` ; $r_1 = 0$) ;
+  - `8` prototypes canoniques `Z = 2` (`CANON86`, tous $r_1 = 1$, dont **`Calme (+1, −1, 2)`** classé sur le périmètre $r_1 = 1$ à mobilisation $A$ basse) ;
+  - `48` repères Bloc A `Z = 3..5` (`24` `CANON86` à $r_1 = 1$ + `24` `DYAD_R` à $r_1 = 1/2$, ex. `Audace`, `Crispation`, `Relaxation`, `Passion`, `Mélancolie`, `Désabusement`) ;
+  - `48` repères Bloc B `Z = 3..5` (`L1–L4`, tous $r_1 = 1$ : `40` `CANON86` + `8` `DYAD_T` `1/2` en `Z = 3`, incluant `Haine (−2,+4,4) ↔ Affection (+4,−2,4)`, `Rancœur (−4,+2,4) ↔ Attendrissement (+2,−4,4)` et `Détachement (−6,−2,5)` en Q3 négatif) + la paire emblématique `DYAD_T (3/4)` `Z = 4 L2` citée au Tableau 1b : **`Sérénité (+3/4, +21/4, 4) ↔ Angoisse (−21/4, −3/4, 4)`** (`25` paires latérales uniques).
+- **Échelles visuelles analogiques (VAS) natives (zéro échelle ordinale 1–7) :**
+  1. **`rating_X` (Attente / révisabilité épistémique, VAS `-100` à `+100`)** — *normalisée sur `[-1, +1]`* ;
+  2. **`rating_Y` (Contrôlabilité instrumentale stricte, VAS `-100` à `+100`)** — *normalisée sur `[-1, +1]`* ;
+  3. **`rating_A` (Mobilisation allostatique / activation perçue, VAS `0` à `100`)** — *normalisée sur `[0, 1]`, qualifiant transversalement l'amplitude de mobilisation allostatique de la trajectoire (`allostaticMobilization` A1 / `(M_t, L_t)` A2-β), sans coordonnée spatiale supplémentaire* ;
+  4. **`rating_V` (Tonalité hédonique / valence, VAS `-100` à `+100`)** — *normalisée sur `[-1, +1]`* ;
+  5. **`rating_D` (PAD Dominance dédiée, VAS `-100` à `+100`)** — *Option A validée : curseur adapté de Mehrabian & Russell (1974) / SAM (Bradley & Lang, 1994), ancré « Submergé / contrôlé par la situation » à « Dominant / maître de soi / autonome », permettant la comparaison directe au **PAD canonique indépendant `(V, A, D)`** en complément de l'ablation imbriquée **`(V, A, Y)`*** ;
+  6. **Sous-bloc multi-indicateurs HTMT (`8` items stratifiés/participant) :** 3 indicateurs VAS courts pour `X` (`rating_X1` révisabilité, `rating_X2` ouverture épistémique, `rating_X3` sécurité d'ajustement 3A) et 3 pour `V` (`rating_V1` tonalité hédonique, `rating_V2` plaisir–déplaisir, `rating_V3` attractivité affective).
+- **Six sous-critères tous raccordés au verdict `1A` :**
+  - **1A-i (`Y` agentique vs aversif faible contrôle) :** $d_z \ge 0{,}50$, IC 95 % $> 0$, $\text{BF}_{10} > 10$ *(réfuté si $d_z < 0{,}30$, IC 95 % incluant `0`, ou $\text{BF}_{01} > 10$)*.
+  - **1A-ii-a (`2A` révisé — Engagement attentionnel radial $r_1$ sur Bloc A `Z = 3..5`) :** $r_{1,\text{emp}} = |x| + |y|$ est supérieur sur `CANON86` ($r_1 = 1$) que sur `DYAD_R` ($r_1 = 1/2$) ($d_z \ge 0{,}40$, $\text{BF}_{10} > 10$) et le modèle hiérarchique surface remplie bat l'anneau plat en `arviz.loo` ($\Delta\text{ELPD} > 2\,\text{SE}$) *(réfuté si $d_z < 0{,}20$, $\text{BF}_{01} > 10$, ou $\Delta\text{ELPD} < -2\,\text{SE}$)*.
+  - **1A-ii-b (`2A` révisé — Découplage $r_1$ vs mobilisation allostatique transversale $A$) :** $|r(r_{1,\text{emp}}, A)| \le 0{,}70$ au niveau essai et centroïdes d'items *(réfuté si $> 0{,}70$)*. Audit descriptif des dissociations clés (`Calme`, `Paix`, `Sérénité`, `Acceptation`, `Tranquillité`, `Patience` à $r_1 = 1, A$ bas vs `Passion`, `Exubérance`, `Ardeur`, `Audace`, `Crispation`, `Vexation` à $r_1 = 1/2, A$ modéré/haut).
+  - **1A-iii (Orthogonalité `Y/A` & modèles rivaux sur les 9 secteurs fonctionnels) :** $|r(Y, A)| \le 0{,}70$ (essai & centroïdes) **ET** victoire `arviz.loo` ($\Delta\text{ELPD} > 2\,\text{SE}$) de **`CARTO_3D (X, Y, A)`** contre **`Russell 2D (V, A)`**, **`PAD 3D (V, A, Y)`**, **`PAD 3D (V, A, D)`** et **`Valence 1D (V)`** *(réfuté si $|r| > 0{,}70$ ou si l'un quelconque des rivaux bat `CARTO_3D` de $> 2\,\text{SE}$)*.
+  - **1A-iv (Symétrie d'accommodation sur `Q4`, raccordée au verdict) :** `Y(maîtrise) > Y(accommodation)` ($d_z \ge 0{,}50, \text{BF}_{10} > 10$ ; réfuté si $d_z < 0{,}30$, IC 95 % $\le 0$, ou $\text{BF}_{01} > 10$) **ET** valence nette positive sur `Q4` ($\bar{V} > 0$, IC 95 % $> 0$, $\text{BF}_{10} > 10$ ; réfuté si $\bar{V} \le 0$ ou $\text{BF}_{01} > 10$).
+  - **3A-HTMT (Validité discriminante `X` vs `V`, raccordée au verdict) :** **`HTMT < 0,85`** (Henseler et al., 2015 ; et diagnostic `HTMT2`, Roemer et al., 2021) avec borne supérieure d'IC 95 % cluster-bootstrap participant $< 0{,}85$ *(réfuté si $\text{HTMT} \ge 0{,}85$)*.
+
+### 2.2. Test 1B — Exposant libre $p$ sur la frontière de capacité $r_1 = 1$ (**`Calme` inclus**, P1)
+
+Sur l'ensemble des observations de périmètre `radial_tier == "perimeter_r1_1"` (`82` items uniques `Z = 2..5`, **`Calme (+1, −1, 2)` explicitement inclus**, zéro empilement FR+EN), quatre modèles hiérarchiques NumPyro (marginalisation exacte Woodbury participant + effet aléatoire `item_id` partagé + indicateur `cohort`) prédisent le rayon euclidien observable $r_2(\theta) = \sqrt{x^2 + y^2}$ :
+1. **`M_Lp` (exposant libre $p$) :** $\log p \sim \mathcal{N}_{\text{tronq}}(\log\sqrt{2}, 0{,}45^2;\, [\log 0{,}55, \log 3{,}20])$ ;
+2. **`M_L1` (`p = 1`, CARTOGRAFFECT)** ;
+3. **`M_L2` (`p = 2`, Russell, 1980)** ;
+4. **`M_free` ($r_2 = b_0 + b_1\sin(2\theta)$, $b_1 \ge 0$, absence de contrainte budgétaire radiale)**.
+
+- **Corroboration (double victoire obligatoire) :** $\hat{p} \in [0{,}80, 1{,}35]$ (ICr 95 % $< 1{,}70$) **ET** $\text{Corr}(|X|, |Y|) < 0$ (sur items uniques) **ET** **`M_L1` bat `M_L2` ET `M_free`** à la fois en `arviz.loo` ($\Delta\text{ELPD} > 2\,\text{SE}$) et en Bridge Sampling ($\text{BF}_{10} > 10$ contre chacun des deux).
+- **Abandon / Réfutation explicite de $L_1$ :** $\hat{p} \ge 1{,}70$ **OU** $\text{Corr}(|X|, |Y|) \ge 0$ **OU** victoire de `M_L2` ou `M_free` en `arviz.loo` ($\Delta\text{ELPD} < -2\,\text{SE}$) **OU** $\text{BF}_{01} > 10$ en faveur de `M_L2` ou `M_free`.
+
+### 2.3. Test 1C — Bijection `2 × 2` de Rolls (`Z = 2`) & échange contralatéral `L1–L4`
+
+#### Volet 1C-i — Bijection `2 × 2` de Rolls (`Z = 2`, 2 variantes parallèles / cellule)
+- Scénarios verbatim non lexicalisés (§8.1) opérationnalisant les 4 contingences de stimuli de **Rolls (2005, 2014, 2025)** (rigoureusement dissociées de Skinner, 1953 : `Pun−` décrit la cessation externe autonome d'une contrainte sous `-Y`, jamais un évitement actif `R−`).
+- **Modèles rivaux confrontés en `arviz.loo` hiérarchique (quadrature Gauss-Hermite 11 points sur les 8 prototypes `Z = 2`) :**
+  1. **`M_CARTO_Rolls` :** `Rew+ → Désir`, `Rew− → Colère`, `Pun+ → Dégoût`, `Pun− → Calme` ;
+  2. **`M_Rolls_Original` (Rolls, 2005, 2014, 2025) :** `Rew+ → Joie/Désir`, `Rew− → Colère/Tristesse`, **`Pun+ → Peur`**, `Pun− → Calme` (avec contrastes diagnostiques explicites `Pun+: Dégoût vs Peur` et `Rew−: Colère vs Tristesse`) ;
+  3. **`M_Valence_1D`** (fusionne `Rew+/Pun−` vs `Rew−/Pun+`) ;
+  4. **`M_Russell_2D (V, A)`** ;
+  5. **`M_PAD_3D_VAD (V, A, D)`**.
+- **Corroboration :** **4/4 cellules top-1 ET $\text{BF}_{10} > 10$ sur 4/4 cellules** (raccordé au verdict) **ET** victoire `arviz.loo` ($\Delta\text{ELPD} > 2\,\text{SE}$) contre `M_Rolls_Original`, `M_Valence_1D` et `M_Russell_2D`. **Réfutation :** échec top-1 ou $\text{BF}_{01} > 10$ sur une seule cellule, ou victoire d'un rival en `arviz.loo`.
+
+#### Volet 1C-ii — Loi contralatérale des `25` paires latérales uniques `L1–L4` *(zéro pseudoréplication FR+EN)*
+- Chaque observation du pôle `second` est prédite en **leave-participant-out strict** à partir du centroïde du pôle `first` sous `M_contralateral` `(-sgn(x1)|y1|, -sgn(y1)|x1|)` vs **inversion centrale pure `(-x1, -y1)`** (Woodbury participant + `pair_group_id` aléatoire + Bridge Sampling).
+- **Corroboration :** $r_{\Delta\text{dom}} > 0{,}50$, victoire `arviz.loo` ($\Delta\text{ELPD} > 2\,\text{SE}$) et Bridge Sampling ($\text{BF}_{10} > 10$). **Réfutation :** $r_{\Delta\text{dom}} \le 0$, victoire de l'inversion centrale pure, ou $\text{BF}_{01} > 10$.
+- Audit descriptif du découplage de $A$ (`Fierté/Honte` iso-énergétiques vs `Sérénité/Angoisse`, `Paix/Tourment`, `Colère/Calme` asymétriques).
+
+### 2.4. Test 1D — Prédiction risquée P4-b (`(+X faible, −Y fort) → V > 0` vs modèle additif)
+
+- Chaque participant évalue **3 vignettes verbatim** (§8.2) : les 2 cibles `P4b_target_A/B` (`+X faible, −Y fort`) + 1 vignette de calibrage (`P4b_ctrl_neg` ou `P4b_ctrl_pos`).
+- **Contrôle de manipulation pré-enregistré sur `P4b_target` :** $0 < \bar{X} \le 0{,}45$, $\bar{Y} \le -0{,}45$, et $|\bar{Y}| > |\bar{X}|$.
+- **Comparaison hiérarchique `arviz.loo` (Woodbury + `scenario_id` aléatoire) :**
+  - **`M_CARTO_lexicographic` :** $\mu_V = b_0 + b_{\text{sign}}\tanh(k X) + b_X X + b_{Y,0}\operatorname{sech}^2(k X) Y$ ;
+  - **`M_additive` :** $\mu_V = b_0 + b_X X + b_Y Y$ ($b_X, b_Y > 0$).
+- **Corroboration :** contrôle manipulation validé, $\bar{V} > +0{,}10$ (IC 95 % $> 0$, JZS $\text{BF}_{10} > 10$) et victoire `M_CARTO_lexicographic` ($\Delta\text{ELPD} > 2\,\text{SE}$). **Réfutation :** échec manipulation, $\bar{V} \le 0$, IC 95 % $\le 0$, $\text{BF}_{01} > 10$, ou victoire de `M_additive`.
+
+### 2.5. Test 1E — Médiation instrumentale P5a & P5b séparés depuis `Peur (−2, 0, 2)`
+
+- Chaque participant évalue **2 paires Temps 1 → Temps 2** issues de 2 amorces distinctes (§8.3) : `P5a_Y_up` (`-X` constant, `+Y↑`) et `P5b_Y_down` (`-X` constant, `-Y↓`, exposition aversive maintenue).
+- **Contrôles de manipulation :** $Y(\text{P5a}) > Y(\text{P5b})$ ($d_z \ge 0{,}50, \text{BF}_{10} > 10$) et $\bar{X} < -0{,}20$ dans les deux conditions.
+- **`P5a` (verdict séparé) :** `Colère` top-1 devant le 2e choix, $\text{BF}_{10} > 10$, et $P(\text{Colère} \mid \text{P5a}) > P(\text{Colère} \mid \text{P5b})$.
+- **`P5b` (verdict séparé vs `Tristesse / Impuissance`) :** `Dégoût` top-1 devant le 2e choix et spécifiquement devant `Tristesse` ($\text{BF}_{10} > 10$), **ET** victoire `arviz.loo` (GH11) de `M_CARTO_P5` (`P5a → Colère`, `P5b → Dégoût`) contre **`M_Rival_P5_Tristesse`** (`P5a → Colère`, `P5b → Tristesse`) et `M_Null_P5` ($\Delta\text{ELPD} > 2\,\text{SE}$).
+- **Verdict `1E` :** `REFUTED` si `P5a` **ou** `P5b` est réfuté ; `CORROBORATED` **ssi `P5a` et `P5b` sont tous deux corroborés**.
 
 ---
 
-### 2.3. Test 1C — Bijection $2 \times 2$ de Rolls sur $Z = 2$ et loi contralatérale des 8 paires conjuguées (`A1–D2` & `L1–L4`)
+## 3. Plan d'Échantillonnage, Puissance Formelle & Charge de Passation
 
-Ce test se compose de **deux volets conjoints**, tous deux requis pour corroboration :
+- **Échantillon cible :** $N_{\text{brut}} = 660$ (`330` FR + `330` EN) afin de garantir **$N_{\text{analysable}} \ge 600$** ($\ge 300$ FR + $\ge 300$ EN) après ~8–9 % d'exclusions QC pré-enregistrées.
+- **Budget de passation détaillé (~15 min médian) :**
+  1. Consentement, consignes et calibrage visuel des curseurs VAS (`~1,5 min`) ;
+  2. **24 repères Tableau 1b** (BIBD stratifié : `16` périmètre + `7` intérieur + `1` centre ; **~131 évaluations/item sur $N = 600$**) : `16` items standards sur 5 VAS (`X, Y, A, V, D`, ~15 s/item = `4,0 min`) + **`8` items du sous-bloc HTMT** sur 10 VAS (`X1–X3, V1–V3, Y, A, D`, ~28 s/item = `3,7 min`) ;
+  3. **4 scénarios Rolls `2 × 2`** (1 tiré aléatoirement parmi 2 variantes par cellule ; choix forcé 8 prototypes + 5 VAS, `~2,4 min`) ;
+  4. **3 scénarios P4-b** (`2` cibles + `1` calibrage ; 5 VAS, `~1,5 min`) ;
+  5. **2 séquences P5** (`P5a` + `P5b` sur amorces distinctes ; T1 2 VAS + T2 choix forcé & 5 VAS, `~1,5 min`) ;
+  6. **4 contrôles d'attention explicites** insérés aléatoirement (`~0,4 min`).
+  *Total estimé : **~15,0 min** (~25 % sous le plafond de fatigue cognitive en ligne de 20 min).*
 
-#### Volet 1C-i — Bijection $2 \times 2$ de Rolls bornée strictement à $Z = 2$
-- **Protocole en aveugle :** Chaque participant lit 4 séries de scénarios situationnels non lexicalisés (aucun mot d'émotion dans l'énoncé) opérationnalisant les 4 contingences de stimuli de Rolls (2014) :
-  - `Rew+` ($S^+$, ajout/acquisition d'une récompense sous prise instrumentale active) $\to$ prédiction **`Désir`** `(+1, +1, 2)` ;
-  - `Rew−` ($\overline{S^+}$, retrait/omission frustrative d'une récompense attendue avec prise d'action disponible) $\to$ prédiction **`Colère`** `(-1, +1, 2)` ;
-  - `Pun+` ($S^-$, présentation subie d'un stimulus punitif/aversif sous faible contrôle instrumental) $\to$ prédiction **`Dégoût`** `(-1, -1, 2)` ;
-  - `Pun−` ($\overline{S^-}$, cessation/omission d'une punition face à une limite objective d'action, rigoureusement dissociée de l'évitement opérant actif skinnerien `R−`) $\to$ prédiction **`Calme`** `(+1, -1, 2)` *(sans aucun qualificatif additionnel)*.
-- **Mesures :** Choix forcé parmi les **8 prototypes canoniques de $Z = 2$** (`Désir`, `Colère`, `Dégoût`, `Calme`, `Joie`, `Tristesse`, `Courage`, `Peur`, en ordre aléatoire) + évaluations continues $(X, Y, A, V)$.
-- **Modèles rivaux :** (a) Modèle **Valence 1D** (fusionnant `Rew+`/`Pun−` en positif et `Rew−`/`Pun+` en négatif) ; (b) Modèle **Valence–Activation 2D (Russell, 1980)**.
-- **Critères de RÉFUTATION de 1C-i :** Réfuté si **l'une quelconque des 4 cellules** échoue à prédire son prototype désigné en 1re position devant son plus proche concurrent ($\text{BF}_{01} > 10$ ou taux inférieur au concurrent), **OU** si le modèle Valence 1D ou Russell 2D surpasse la factorisation Rolls $2 \times 2$ en LOO-CV / WAIC ($\Delta\text{ELPD} > 2\,\text{SE}$).
-
-#### Volet 1C-ii — Loi contralatérale des 8 paires conjuguées (`A1–D2` & `L1–L4`), découplée de $A' = A$
-- **Objet théorique :** Théorèmes Lean 4 `contralateral_swaps_amplitudes` (`Cartograffect/AffectiveMatrix.lean:334`) et `contralateral_group_bindings` (`Cartograffect/AffectiveTaxonomy.lean:307`), structurant les 17 sous-secteurs du Tableau 1b en 1 centre fixe + 4 paires axiales/diagonales (`A1, A2, D1, D2`) + **4 paires latérales contralatérales (`L1–L4`)** :
-  - **L1 (`Q1 dom. +X ↔ Q3 dom. -Y`) :** ex. *Fierté ↔ Honte*, *Estime ↔ Résignation*, *Optimisme actif ↔ Désespoir* ;
-  - **L2 (`Q1 dom. +Y ↔ Q3 dom. -X`) :** ex. *Exaltation ↔ Angoisse*, *Sérénité ↔ Appréhension diffuse*, *Plénitude / Sécurité ↔ Terreur / Tourment* ;
-  - **L3 (`Q2 dom. +Y ↔ Q4 dom. +X`) :** ex. *Frustration ↔ Résilience vive*, *Hostilité ↔ Endurance active / Patience*, *Révolte ↔ Stoïcisme* ;
-  - **L4 (`Q2 dom. -X ↔ Q4 dom. -Y`) :** ex. *Contestation ↔ Répit vif*, *Indignation ↔ Détachement / Lâcher-prise*, *Défiance combative ↔ Recul serein*.
-- **Prédiction géométrique critique sur `L1–L4` :** Pour chaque paire latérale $(s, s')$, les centroïdes empiriques vérifient l'**échange d'axe dominant $|X| \leftrightarrow |Y|$** combiné à l'inversion des deux signes :
-  $$(\hat{X}_{s'}, \hat{Y}_{s'}) = \big(-\text{sgn}(\bar{X}_s)\,|\bar{Y}_s|,\; -\text{sgn}(\bar{Y}_s)\,|\bar{X}_s|\big)$$
-  ce qui se traduit par une corrélation positive élevée entre $\Delta_{\text{dom}}(s) = |\bar{X}_s| - |\bar{Y}_s|$ et $-\Delta_{\text{dom}}(s')$, **sans exiger $A_{s'} = A_s$** (vérification explicite sur des paires iso-énergétiques comme *Fierté ↔ Honte* autant que sur des paires à activation asymétrique comme *Sérénité ↔ Angoisse* ou *Colère ↔ Calme*).
-- **Modèle rival direct :** **Inversion centrale pure** $f_{\text{central}}(x, y) = (-x, -y)$, qui inverse les signes **sans échanger l'axe dominant** (prédisant $\Delta_{\text{dom}}(s') = +\Delta_{\text{dom}}(s)$ au lieu de $-\Delta_{\text{dom}}(s)$).
-- **Critères de RÉFUTATION de 1C-ii :** Réfuté si la corrélation d'échange d'axe dominant $\text{Corr}(\Delta_{\text{dom}}(s), -\Delta_{\text{dom}}(s')) \le 0$, **OU** si l'inversion centrale pure $(-x, -y)$ surpasse l'échange contralatéral en LOO-CV / WAIC ($\Delta\text{ELPD}_{\text{central} - \text{contra}} > 2\,\text{SE}$), **OU** si $\text{BF}_{01}(\text{central vs contra}) > 10$.
-
----
-
-## 3. Plan d'Échantillonnage et Analyse de Puissance Formelle ($N \ge 600$)
-
-### 3.1. Échantillon cible et recrutement bilingue
-- **Effectif analysable garanti :** **$N_{\text{analysable}} \ge 600$** participants adultes naïfs (18–70 ans, sans formation préalable au modèle CARTOGRAFFECT), stratifiés en deux cohortes linguistiques indépendantes :
-  - **Cohorte FR ($n_{\text{analysable}} \ge 300$) :** francophones natifs (Québec / Canada & France / Europe francophone via Prolific / Bilendi).
-  - **Cohorte EN ($n_{\text{analysable}} \ge 300$) :** anglophones natifs (Amérique du Nord & Royaume-Uni via Prolific), permettant un contrôle d'invariance transculturelle et linguistique (traduction/rétro-traduction indépendante par deux traducteurs bilingues certifiés).
-- **Sur-recrutement pré-enregistré contre l'attrition QC :** Recrutement cible de **$N_{\text{brut}} = 660$** (330 FR + 330 EN) afin d'absorber jusqu'à ~9 % d'exclusions pré-enregistrées tout en garantissant $N_{\text{analysable}} \ge 600$ ($\ge 300$ par cohorte).
-
-### 3.2. Justification formelle par analyse de puissance fréquentiste et Bayes Factor Design Analysis (BFDA)
-Les calculs de puissance reposent sur un seuil conservateur $\alpha = 0{,}01$ (fréquentiste) et sur les seuils bayésiens décisifs $\text{BF}_{10} > 10$ / $\text{BF}_{01} > 10$ (Schönbrodt & Wagenmakers, 2018) :
-
-| Cible statistique | Taille d'effet minimale d'intérêt (SESOI) | Puissance fréquentiste ($n = 300$ / cohorte, $\alpha = 0{,}01$) | Puissance fréquentiste ($N = 600$ poolé, $\alpha = 0{,}01$) | Probabilité BFDA $P(\text{BF}_{10} > 10 \mid H_1)$ ($N = 600$) | Probabilité BFDA $P(\text{BF}_{01} > 10 \mid H_0)$ ($N = 600$) |
+| Cible statistique | SESOI | Puissance (`n = 300`, $\alpha = 0{,}01$) | Puissance (`N = 600`, $\alpha = 0{,}01$) | BFDA $P(\text{BF}_{10} > 10 \mid H_1)$ | BFDA $P(\text{BF}_{01} > 10 \mid H_0)$ |
 |:---|:---|:---:|:---:|:---:|:---:|
-| **1A-i : Contraste $Y$** (Agentique vs Aversif faible contrôle) | $d_z = 0{,}30$ | $> 0{,}99$ | $> 0{,}999$ | $> 0{,}999$ | $> 0{,}95$ |
-| **1A-ii : Contraste $A$** (Périmètre vs Intérieur) | $d_z = 0{,}25$ | $0{,}95$ | $> 0{,}999$ | $> 0{,}99$ | $> 0{,}94$ |
-| **1A-iii : Corrélation $r(Y, A)$** (test contre $|r| = 0{,}70$) | $\Delta z_{\text{Fisher}} = 0{,}20$ | $0{,}92$ | $> 0{,}99$ | $> 0{,}99$ | $> 0{,}95$ |
-| **1B : Exposant libre $p$** ($L_1$ vs $L_2$, 54 centroïdes frontières FR/EN) | $\Delta p = 0{,}40$ (SE centroïde $\approx 0{,}018$) | $> 0{,}98$ | $> 0{,}999$ | $> 0{,}99$ | $> 0{,}96$ |
-| **1C-i : Bijection Rolls $Z = 2$** (chaque cellule vs concurrent) | $\Delta p_{\text{acc}} = 0{,}12$ | $0{,}96$ | $> 0{,}999$ | $> 0{,}99$ | $> 0{,}95$ |
-| **1C-ii : Échange contralatéral `L1–L4`** ($M_{\text{contra}}$ vs $M_{\text{central}}$) | $\Delta\text{RMSE} \ge 0{,}10$ sur 28 centroïdes de paires | $> 0{,}95$ | $> 0{,}99$ | $> 0{,}98$ | $> 0{,}95$ |
-
-Avec 24 items stratifiés par participant (plan incomplet équilibré BIBD garantissant que chaque jalon du Tableau 1b est évalué par au moins $n \approx 290$ participants, soit $\text{SE}_{\text{centroïde}} \approx 0{,}016$ sur $[-1, 1]$) + les 4 scénarios Rolls $Z = 2$ évalués par tous les participants ($N \ge 600$), la précision des centroïdes assure une séparation non ambiguë entre $p = 1$ et $p = 2$ ainsi qu'entre échange contralatéral et inversion centrale pure.
-
----
-
-## 4. Critères d'Exclusion, Contrôle Qualité et Invariance Linguistique
-
-1. **Critères d'exclusion pré-enregistrés (appliqués en aveugle avant toute analyse d'hypothèse) :**
-   - Échec à $\ge 2$ sur 4 items de contrôle d'attention explicites insérés aléatoirement ;
-   - Temps total de complétion $< 40\%$ de la médiane de la cohorte (speeders) ou absence totale de variance sur les échelles $X$ et $Y$ ($\text{SD}_X < 0{,}15$ et $\text{SD}_Y < 0{,}15$, straight-lining) ;
-   - Taux de données manquantes $> 20\%$ sur la session.
-2. **Gestion des données manquantes (< 20 % par participant) :** Vraisemblance complète sur les observations présentes (aucune suppression *listwise* arbitraire ; sensibilité par imputation multiple vérifiée si taux global $> 5\%$).
-3. **Invariance transculturelle FR vs EN :** Chaque test 1A, 1B et 1C est d'abord rapporté sur l'échantillon global ($N \ge 600$), puis répliqué séparément dans les cohortes FR ($n \ge 300$) et EN ($n \ge 300$). L'invariance structurale des centroïdes $(X, Y, A)$ entre FR et EN est quantifiée par congruence de Tucker ($\phi \ge 0{,}90$) et corrélation de Procrustes ; toute divergence significative entre cohortes est rapportée comme limite d'universalité lexicale (cf. Jackson et al., 2019 ; Mesquita et al., 2017) sans ajustement *post hoc* des seuils.
+| **1A-i : Contraste `Y`** | $d_z = 0{,}30$ | $> 0{,}99$ | $> 0{,}999$ | $> 0{,}999$ | $> 0{,}95$ |
+| **1A-ii-a : Contraste $r_1$ Bloc A (`2A`)** | $d_z = 0{,}25$ | $0{,}95$ | $> 0{,}999$ | $> 0{,}99$ | $> 0{,}94$ |
+| **1A-iv : Accommodation vs maîtrise** | $d_z = 0{,}30$ / $V > 0$ | $> 0{,}99$ | $> 0{,}999$ | $> 0{,}99$ | $> 0{,}95$ |
+| **3A-HTMT : `X` vs `V`** (`~4 800` lignes HTMT) | $\Delta\text{HTMT} = 0{,}10$ | $> 0{,}99$ | $> 0{,}999$ | — | — |
+| **1B : Exposant libre $p$ (`Calme` inclus)** | $\Delta p = 0{,}40$ | $> 0{,}98$ | $> 0{,}999$ | $> 0{,}99$ | $> 0{,}96$ |
+| **1C-i : Rolls `2 × 2` (4/4 cellules)** | $\Delta p_{\text{acc}} = 0{,}12$ | $0{,}96$ | $> 0{,}999$ | $> 0{,}99$ | $> 0{,}95$ |
+| **1C-ii : Échange `L1–L4` (`25` paires uniques)** | $\Delta\text{RMSE} \ge 0{,}10$ | $> 0{,}95$ | $> 0{,}99$ | $> 0{,}98$ | $> 0{,}95$ |
+| **1D : P4-b `(+X faible, −Y fort)`** | $V > +0{,}10$ ($d_z = 0{,}25$) | $0{,}95$ | $> 0{,}999$ | $> 0{,}99$ | $> 0{,}95$ |
+| **1E : P5a & P5b (`Dégoût` vs `Tristesse`)** | $\Delta p_{\text{acc}} = 0{,}12$ | $0{,}96$ | $> 0{,}999$ | $> 0{,}99$ | $> 0{,}95$ |
 
 ---
 
-## 5. Tableau de Plan d'Étude (Study Design Table — Format Stage 1 Registered Report)
+## 4. Contrôle Qualité (4 Filtres VAS) & Invariance Linguistique FR/EN
 
-| Question de recherche | Hypothèse | Plan d'échantillonnage | Plan d'analyse (`study1_analysis_pipeline.py`) | Interprétation selon les résultats possibles |
+1. **4 filtres QC pré-enregistrés (appliqués en aveugle avant toute inférence, décomptes rapportés individuellement) :**
+   - **Attention checks :** exclusion si $\ge 2/4$ échecs ;
+   - **Speeders :** exclusion si temps total $< 40\%$ de la **médiane de sa cohorte** (FR et EN calculées séparément) ;
+   - **Données manquantes :** exclusion si taux de NA $> 20\%$ sur les variables VAS assignées *(les participants avec $0 < \text{NA} \le 20\%$ sont **conservés** et analysés sur leurs observations présentes, sans suppression listwise)* ;
+   - **Straight-lining calibré sur VAS `[-100, +100]` :** exclusion si $\text{SD}(\text{rating\_X}) < 5{,}0$ **ET** $\text{SD}(\text{rating\_Y}) < 5{,}0$ (`< 2,5 %` de l'étendue bipolaire de `200` points).
+2. **Suppression de la pseudoréplication FR+EN & invariance structurale :** Aucun centroïde `(cohort, item_id)` n'est empilé comme item indépendant. L'analyse poolée modélise `item_id` partagé + `cohort` en effet fixe. Les **5 tests (1A–1E)** sont ensuite **répliqués séparément dans FR ($n \ge 300$) et EN ($n \ge 300$)**. L'invariance structurale est évaluée par **congruence de Tucker ($\phi \ge 0{,}90$ par axe `X, Y, A, V` et globale ; Lorenzo-Seva & ten Berge, 2006)** et **Procrustes orthogonal** (disparité $m^2$, $r_{\text{Proc}} = \sqrt{1 - m^2}$, identification des 5 items les plus divergents).
+
+---
+
+## 5. Spécification Bayésienne Hiérarchique (`NumPyro + JAX + ArviZ 1.3.0`) & Study Design Table
+
+- **Deux profils CLI configurables (`protocols/study1_analysis_pipeline.py`) :**
+  - `--profile full` *(défaut pour données empiriques gelées OSF)* : `4` chaînes NUTS, `1 000` warmup + `1 000` tirages (`4 000` postérieurs), `max_tree_depth = 10`, `B = 2 000` bootstrap HTMT, `4 000` tirages Bridge Sampling, quadrature de Gauss-Hermite à **`11` points**.
+  - `--profile fast` *(défaut pour `--dry-run` et tests unitaires)* : `2` chaînes vectorisées, `150` warmup + `250` tirages (`500` postérieurs), `max_tree_depth = 5`, `B = 300` bootstrap HTMT, `600` tirages Bridge Sampling, quadrature de Gauss-Hermite à **`3` points** (ordre 5 exact pour $u_s \sim \mathcal{N}(0, \tau_s^2)$) sur tous les modèles **`1C-i`** (*template*, `Russell`, `PAD`, avec prior faiblement informatif $W \sim \mathcal{N}(0, 1)$) et **`1E`** ; le modèle multinomial groupé par participant `Q = 1` préconditionné par Hessienne analytique softmax au MAP (`50` warmup + `200` tirages, `max_tree_depth = 3`) est employé uniquement sur les modèles à 9 classes `1A-iii` en `fast`, tandis que `--profile full` (données empiriques OSF) emploie la quadrature de Gauss-Hermite à **`11` points** sur 100 % des modèles catégoriels (`1A-iii`, `1C-i`, `1E`).
+- **Vrai PSIS-LOO (`arviz.loo`, $\max \hat{k} < 0,7$) :** Conformément à Merkle et al. (2019), les effets aléatoires sont marginalisés exactement avant évaluation de la log-vraisemblance :
+  - **Leave-One-Item-Out exact par statistiques suffisantes Woodbury** avec prior faiblement informatif évitant zéro `Gamma(2, 25)` sur $\tau_{\text{item}}$ (Chung et al., 2013) pour `1A-ii-a` et `1B` (angle empirique non circulaire de centroïde d'item $\theta_i = \operatorname{atan2}(|\bar{y}_i|, |\bar{x}_i|)$, zéro coordonnée théorique utilisée) ;
+  - **Leave-One-Participant-Out exact par Woodbury** pour `1C-ii` (statistiques suffisantes des résidus) et `1D`, et par **quadrature de Gauss-Hermite** (`11` points en `full`, `3` points en `fast`) pour les modèles catégoriels hiérarchiques `1A-iii`, `1C-i` et `1E`.
+  Les modèles multinomiaux `1A-iii` et `1C-i` (`Russell`, `PAD`) utilisent en outre un **préconditionnement affine exact par Hessienne analytique softmax au MAP** (L-BFGS-B + décomposition spectrale) préservant strictement la postérieure exacte, ainsi qu'une mise en cache `@jax.jit` (tableaux paddés statiques) évitant toute recompilation XLA. Le diagnostic `khat_ok` (`max_pareto_k < 0,7`) est vérifié sur 100 % des modèles et raccordé au verdict global.
+- **Verdict global sans angle mort :** `REFUTED` si au moins 1 test parmi `1A–1E` est `REFUTED` ; `CORROBORATED` **ssi 5/5 tests sont `CORROBORATED`** **ET** invariance FR/EN ($\phi \ge 0{,}90$) **ET** 100 % des modèles PSIS-LOO ont $\hat{k} < 0,7$ ; sinon `INCONCLUSIVE`.
+
+| Test | Question | Modèles rivaux explicites | Critère corroboration | Critère réfutation |
 |:---|:---|:---|:---|:---|
-| **Q1A.** L'axe `Y` mesure-t-il la contrôlabilité instrumentale stricte indépendamment de la mobilisation allostatique transversale `A`, et `A` structure-t-il radialement la surface remplie du Tableau 1b ? | **H1A-i :** $Y_{\text{agentique}} > Y_{\text{aversif faible ctrl}}$ ($d_z \ge 0{,}50$).<br>**H1A-ii :** $A_{\text{périmètre}} > A_{\text{intérieur}}$ ($d_z \ge 0{,}40$).<br>**H1A-iii :** $|r(Y, A)| \le 0{,}70$ et 3 canaux $(X, Y, A)$ > 2D Russell $(V, A)$. | $N_{\text{analysable}} \ge 600$ (300 FR + 300 EN), 24 jalons stratifiés du Tableau 1b / sujet en aveugle sur échelles VAS $(X, Y, A, V)$. Puissance $> 0{,}99$ ($\alpha = 0{,}01$), BFDA $> 0{,}99$. | Contrastes appariés intra-sujets ($d_z$, IC 95 %, JZS $\text{BF}_{10}/\text{BF}_{01}$), corrélation $r(Y, A)$ (essai & centroïdes), PSIS-LOO-CV / WAIC surface remplie vs anneau plat vs 2D Russell. | **Corroboré :** $d_z(Y) \ge 0{,}50$, $d_z(A) \ge 0{,}40$, $\text{BF}_{10} > 10$, $|r(Y, A)| \le 0{,}70$, victoire LOO-CV.<br>**Réfuté :** $d_z(Y) < 0{,}30$ OU $d_z(A) < 0{,}20$ OU $|r(Y, A)| > 0{,}70$ OU $\text{BF}_{01} > 10$ OU défaite LOO-CV $\Rightarrow$ rejet de l'Option 1A / surface remplie. |
-| **Q1B.** La frontière de capacité ($A = 1$) obéit-elle au losange $L_1$ ($p \approx 1$) contre le circomplexe euclidien $L_2$ ($p = 2$) et un modèle sans budget radial ? | **H1B (P1) :** Sur les jalons frontières ($A$ haut), $\hat{p} \in [0{,}80, 1{,}35]$ et $M_{L_1}$ surpasse $M_{L_2}$ et $M_{\text{free}}$ ($\text{BF}_{10} > 10$, $\Delta\text{ELPD}_{\text{LOO}} > 2\,\text{SE}$). | Mêmes $N \ge 600$ participants ; 54 centroïdes frontières FR/EN couvrant $Z \in \{2, 3, 4, 5\}$ sur VAS continues (anti-plafond). Puissance $> 0{,}99$, BFDA $> 0{,}99$. | Estimation bayésienne libre de $p$ sur $r_2(\theta) = R / (|\cos\theta|^p + |\sin\theta|^p)^{1/p}$ (prior symétrique centré à $\sqrt{2}$), comparaison PSIS-LOO-CV, WAIC et BF contre $M_{L_2}$ ($p=2$) et $M_{\text{free}}$ ($b_1 \ge 0$). | **Corroboré :** $\hat{p} \in [0{,}80, 1{,}35]$, ICr 95 % excluant $1{,}70$, $\text{BF}_{10} > 10$ et victoire LOO-CV vs $L_2$ et $M_{\text{free}}$.<br>**Réfuté (ABANDON $L_1$) :** $\hat{p} \ge 1{,}70$ OU victoire $L_2$ / $M_{\text{free}}$ en LOO-CV OU $\text{BF}_{01} > 10$ $\Rightarrow$ abandon explicite de la métrique $L_1$. |
-| **Q1C.** Les 4 contingences de Rolls (`Rew±/Pun±`) prédisent-elles en aveugle les 4 diagonales de $Z = 2$ (dont `Calme`), et les 4 paires latérales `L1–L4` vérifient-elles l'échange $|X| \leftrightarrow |Y|$ sans exiger $A' = A$ ? | **H1C-i :** `Rew+→Désir`, `Rew−→Colère`, `Pun+→Dégoût`, `Pun−→Calme` en 1re position ($\text{BF}_{10} > 10$ par cellule) et Rolls $2 \times 2$ > Valence 1D en LOO-CV.<br>**H1C-ii :** Sur `L1–L4`, $\text{Corr}(\Delta_{\text{dom}}(s), -\Delta_{\text{dom}}(s')) > 0{,}50$ et $M_{\text{contra}}$ > $M_{\text{central}}$ ($\text{BF}_{10} > 10$, $\Delta\text{ELPD} > 2\,\text{SE}$) avec $A'$ libre. | Mêmes $N \ge 600$ participants ; 4 scénarios Rolls non lexicalisés / sujet ($2\,400+$ obs) + 28 centroïdes de paires latérales `L1–L4` FR/EN. Puissance $> 0{,}99$, BFDA $> 0{,}98$. | Classification 8 prototypes ($Z = 2$), BF Beta-Binomial par cellule vs concurrent, LOO-CV / WAIC Dirichlet-Multinomial vs Valence 1D ; RMSE, $\Delta_{\text{dom}}$, BF et LOO-CV de $f_{\text{contra}}$ vs $f_{\text{central}}(-x, -y)$ + audit descriptif de $A$ (*Fierté↔Honte* vs *Sérénité↔Angoisse*). | **Corroboré :** 4/4 cellules Rolls top-1 ($\text{BF}_{10} > 10$) + victoire LOO-CV ET $\text{Corr}(\Delta_{\text{dom}}) > 0{,}50$ + victoire LOO-CV/BF de $M_{\text{contra}}$ sur $M_{\text{central}}$.<br>**Réfuté :** Échec d'une seule cellule Rolls OU défaite LOO-CV OU $\text{Corr}(\Delta_{\text{dom}}) \le 0$ OU victoire de l'inversion centrale $(-x, -y)$ OU $\text{BF}_{01} > 10$. |
+| **1A + 3A** | Option 1A, `2A` ($r_1$ vs $A$), `1A-iv`, `HTMT` | Anneau plat, `Russell 2D`, `PAD 3D (V,A,D)`, `PAD 3D (V,A,Y)`, `Valence 1D` | 6/6 sous-critères corroborés + victoire LOO sur tous les rivaux + `HTMT < 0,85` (IC sup `< 0,85`) | Échec d'un seul sous-critère, rival battant `CARTO_3D`, $|r| > 0{,}70$, `1A-iv` échoue, ou `HTMT >= 0,85` |
+| **1B (P1)** | Frontière $r_1 = 1$ (`Calme` inclus) | `M_L2` ($p = 2$), `M_free` ($b_1 \ge 0$) | $\hat{p} \in [0{,}80, 1{,}35]$, ICr $< 1{,}70$, $\text{Corr}(|X|,|Y|) < 0$, **double victoire** LOO + BF vs `L2` et `M_free` | $\hat{p} \ge 1{,}70$, $\text{Corr} \ge 0$, défaite LOO ou $\text{BF}_{01} > 10$ vs `L2` ou `M_free` |
+| **1C** | Rolls `2×2` (`Z=2`) + échange `L1–L4` | **`Rolls original (2005, 2014, 2025)`**, `Valence 1D`, `Russell 2D`, `PAD 3D`, **inversion centrale `(-X,-Y)`** | 4/4 top-1 **ET** $\text{BF}_{10} > 10$ (4/4) + victoire LOO vs rivaux + $r_{\Delta\text{dom}} > 0{,}50$ + victoire LOO/BF vs `(-X,-Y)` | Échec 1 cellule, victoire d'un rival, $r_{\Delta\text{dom}} \le 0$, ou victoire `(-X,-Y)` |
+| **1D (P4-b)** | `(+X faible, −Y fort) → V > 0` | Modèle additif ($\beta_X, \beta_Y > 0$) | Manipulation OK, $\bar{V} > +0{,}10$, $\text{BF}_{10} > 10$, victoire LOO `M_CARTO_lexicographic` | Échec manipulation, $\bar{V} \le 0$, $\text{BF}_{01} > 10$, ou victoire modèle additif |
+| **1E (P5a/b)** | `Peur + Y↑ → Colère` & `Y↓ → Dégoût` | **`M_Rival_P5_Tristesse`**, `M_Null_P5` | Manipulation OK, `P5a` **ET** `P5b` corroborés ($\text{BF}_{10} > 10$ `Dégoût` vs `Tristesse` + victoire LOO) | Échec manipulation, `P5a` ou `P5b` réfuté, ou victoire `Tristesse` |
 
 ---
 
-## 6. Vérification Technique Pré-Gel OSF (`pilot_pipeline_dry_run` & `synthetic_identifiability_check`, `V3 = 0`)
+## 6. Vérification Technique Pré-Gel OSF (`pilot_pipeline_dry_run`, `V3 = 0`)
 
-Avant le gel du protocole sur OSF (`https://osf.io/z89sg`) et avant toute collecte sur sujets humains (`V3 = 0`), deux vérifications strictement synthétiques ont été exécutées sur le dépôt :
+Avant tout gel OSF (`https://osf.io/z89sg`) et avant toute collecte humaine (`V3 = 0`), le double dry-run hiérarchique (`python protocols/study1_analysis_pipeline.py --dry-run --profile fast`, `N_brut = 660`) vérifie :
+1. **Monde `cartograffect_v3`** → **`overall_study1_verdict = CORROBORATED`** (5/5 tests `1A–1E` corroborés en poolé, FR séparé et EN séparé ; `HTMT < 0,85` ; Tucker $\phi \ge 0,90$ ; 100 % des modèles `arviz.loo` à `k̂ < 0,7`) ;
+2. **Monde `rival_world`** (Russell $L_2$, anneau plat, couplage `Y/A`, `X ≡ V`, inversion centrale pure, mapping Rolls original `Pun+ → Peur`, modèle additif P4-b, bifurcation P5b `Tristesse`) → **`overall_study1_verdict = REFUTED`** (5/5 tests `1A–1E` réfutés en poolé, FR séparé et EN séparé ; 100 % des modèles `arviz.loo` à `k̂ < 0,7`).
 
-1. **Vérification d'identifiabilité du modèle comportemental v3.0 (préparation Étude 2 — `extensions/in_silico/scripts/v3_identifiability_check.py`, `synthetic_identifiability_check`, `V3 = 0`) :**
-   - Modèle parcimonieux orthogonalisé à 5 paramètres libres $(\rho, p, \gamma_A, \chi, \beta)$ résolvant intégralement la colinéarité v2 (`alpha_0 / gamma_alpha = -0.813`, `beta_X / beta_Y = +0.667`).
-   - Testé sur $N = 80$ agents synthétiques ($T = 240$ essais $2 \times 2$, réponses Likert 1–7 ordinales, 10 % MCAR, 5 % bruit moteur, graine `20260301`) : $\min r_{\text{recovery}} = 0{,}9263 \ge 0{,}70$ et $\max |r_{\text{off-diag}}| = 0{,}1737 < 0{,}35$ ; orthogonalité Option 1A vérifiée ($\text{Corr}(A, \text{sgn}(Y)) = -0{,}0125$) ; asymétrie Option 3b vérifiée (`0.4879` en Charge négative vs `0.0549` en Décharge positive).
-2. **Dry-run exécutable du pipeline confirmatoire d'Étude 1 (`protocols/study1_analysis_pipeline.py --dry-run`, `pilot_pipeline_dry_run`, `V3 = 0`) :**
-   - Exécuté sur deux jeux pilotes simulés ($N_{\text{brut}} = 640$, $N_{\text{analysable}} = 613$) : confirme à la fois la **corroboration exacte** des Tests 1A, 1B et 1C sous processus générateur CARTOGRAFFECT v3.0 et leur **réfutation automatique (`REFUTED`)** sous un processus générateur rival ($L_2$ $p = 2$, inversion centrale pure, couplage $Y/A$, valence 1D) — garantissant l'absence de biais de confirmation codé dans le pipeline.
+**Résultats vérifiés du double dry-run (`epistemic_status = pilot_pipeline_dry_run`, `V3 = 0`, `N_brut = 660`, `--profile fast`, `runtime = 487,89 s`) :**
+*Environnement : Python `3.15.2` · NumPy `2.5.4` · SciPy `1.18.1` · Pandas `3.1.0` · JAX `0.12.0.1` · NumPyro `0.22.0` · ArviZ `1.3.0` (`138` modèles hiérarchiques PSIS-LOO, **`0`** modèle $\ge 0{,}70$).*
+
+| Métrique / Test | Monde `cartograffect_v3` (`V3 = 0`) | Monde `rival_world` (`V3 = 0`) |
+|:---|:---|:---|
+| **QC 4 filtres (`N_analysés / 660`)** | `612` (`301` FR / `311` EN ; excl. : `20` att., `12` speed., `6` NA, `10` straight-line) | `609` (`306` FR / `303` EN ; excl. : `20` att., `13` speed., `8` NA, `10` straight-line) |
+| **Invariance FR/EN** | Tucker $\phi = 0{,}9970$ (`X/Y/A/V/D` $\ge 0{,}9844$), Procrustes $r = 0{,}9982$ (**PASS**) | Tucker $\phi = 0{,}9992$, Procrustes $r = 0{,}9990$ (**PASS**) |
+| **1A + 3A-HTMT** | **`CORROBORATED`** : $d_{z,Y} = 5{,}02$, $d_{z,r_1} = 3{,}66$ ($\Delta\text{ELPD} = +79{,}5$, $z = +30{,}5$), $r(r_1,A) = 0{,}130$, $r(Y,A) = 0{,}251$ ; `CARTO` bat `Russell 2D` ($+13\,421$), `PAD (V,A,Y)` ($+4\,569$), `PAD (V,A,D)` ($+5\,573$), `Valence 1D` ($+16\,271$) ; `1A-iv` $\bar{V} = +0{,}230$ (`BF10 > 10^12`) ; **`HTMT = 0,5695` IC 95 % `[0,5517, 0,5879]`** | **`REFUTED`** : $r(Y,A) = 0{,}826$ (`0,975` items) ; `PAD (V,A,Y)` ($-842$) et `PAD (V,A,D)` ($-800$) battent `CARTO` ; `1A-iv` $\bar{V} = -0{,}053$ ; **`HTMT = 0,9939` IC 95 % `[0,9907, 0,9970]`** |
+| **1B (P1, `Calme` inclus, `82` items)** | **`CORROBORATED`** : $\hat{p} = 1{,}082$ ICr 95 % `[1,060, 1,105]`, `Corr = -0,996` ; `L1 - L2`: $\Delta\text{ELPD} = +108{,}7$ ($z = +17{,}6$, $\text{BF}_{10} > 10^{12}$) ; `L1 - M_free`: $\Delta\text{ELPD} = +110{,}0$ ($z = +17{,}9$, $\text{BF}_{10} > 10^{12}$) | **`REFUTED`** : $\hat{p} = 2{,}129$ ICr 95 % `[2,078, 2,180]`, `Corr = -0,910` ; `L1 - L2`: $\Delta\text{ELPD} = -172{,}9$ ($z = -22{,}6$, $\text{BF}_{01} > 10^{12}$) ; `L1 - M_free`: $\Delta\text{ELPD} = -183{,}1$ ($z = -25{,}4$, $\text{BF}_{01} > 10^{12}$) |
+| **1C-i (Rolls `2×2`)** | **`CORROBORATED`** : 4/4 top-1 (`Rew+` `73,4%`, `Rew-` `77,8%`, `Pun+` `74,4%`, `Pun-` `77,0%`, tous $\text{BF}_{10} > 10^{12}$) ; `CARTO - RollsOrig` $\Delta\text{ELPD} = +622{,}8$ ($z = +16{,}9$) ; bat `Valence 1D` ($+1\,155$), `Russell 2D` ($+640$), `PAD 3D` ($+159$) | **`REFUTED`** : 1/4 top-1 (`Rew+` `26,9%`, `Rew-` `30,9%`, `Pun+` `15,8%`, `Pun-` `55,5%`) ; `CARTO - RollsOrig` $\Delta\text{ELPD} = -752{,}2$ ($z = -19{,}4$) |
+| **1C-ii (`L1–L4`, `25` paires)** | **`CORROBORATED`** : $r_{\Delta\text{dom}} = +0{,}999$, `RMSE = 0,022` vs `0,512`, $\Delta\text{ELPD} = +7\,671{,}7$ ($z = +60{,}4$, $\text{BF}_{10} > 10^{12}$) | **`REFUTED`** : $r_{\Delta\text{dom}} = -0{,}999$, `RMSE = 0,888` vs `0,863`, $\Delta\text{ELPD} = -183{,}0$ ($z = -6{,}5$, $\text{BF}_{01} > 10^{12}$) |
+| **1D (P4-b)** | **`CORROBORATED`** : manip OK (`X=+0,229, Y=-0,787`), $\bar{V} = +0{,}307$ (`[+0,297, +0,316]`, $\text{BF}_{10} > 10^{12}$), $\Delta\text{ELPD} = +28{,}2$ ($z = +3{,}11$) | **`REFUTED`** : $\bar{V} = -0{,}394$ (`[-0,404, -0,385]`), $\Delta\text{ELPD} = -11{,}2$ ($z = -1{,}65$) |
+| **1E (P5a & P5b)** | **`CORROBORATED`** : `P5a` `Colère` `77,5%` (`CORROBORATED`), `P5b` `Dégoût` `67,7%` vs `Tristesse` `15,4%` ($\text{BF}_{10} > 10^{12}$, $\Delta\text{ELPD} = +143{,}4$, $z = +6{,}50$) | **`REFUTED`** : `P5a` `Colère` `78,0%` (`CORROBORATED`), `P5b` `Dégoût` `14,3%` vs `Tristesse` `70,1%` ($\Delta\text{ELPD} = -131{,}4$, $z = -6{,}15$, `REFUTED`) |
+| **Réplications FR / EN** | **5/5 `CORROBORATED`** en `FR` et **5/5 `CORROBORATED`** en `EN` | **5/5 `REFUTED`** en `FR` et **5/5 `REFUTED`** en `EN` |
+| **Diagnostic Pareto $\max \hat{k}$** | Poolé `0,5675` · FR `0,6030` · EN `0,5611` (**69/69 `< 0,70`**) | Poolé `0,4882` · FR `0,5252` · EN `0,4864` (**69/69 `< 0,70`**) |
+| **Verdict global** | **`CORROBORATED`** | **`REFUTED`** |
 
 ---
 
-## 7. Éthique, Science Ouverte et Déclaration de Transparence IA
+## 7. Éthique, Science Ouverte, Transparence IA & Porte de Validation Clinique
 
-- **Éthique et consentement :** Collecte anonyme en ligne auprès d'adultes majeurs consentants après approbation d'un comité d'éthique de la recherche indépendant (IRB / CER) ; aucune donnée nominative ni biométrique collectée en Étude 1 ; rémunération équitable conforme aux standards Prolific ($\ge 9{,}00$ £/h ou équivalent CAD/EUR).
-- **Science ouverte (TOP Niveau 3 / FAIR4RS) :** Gel horodaté du présent protocole et du script `protocols/study1_analysis_pipeline.py` sur OSF (`https://osf.io/z89sg`) avant inclusion du premier participant ; publication intégrale des données brutes anonymisées (CC-BY-4.0), du code d'analyse exact (AGPL-3.0-or-later) et du manuscrit Stage 2 quel que soit le verdict (corroboration ou réfutation).
-- **Transparence IA :** L'auteur (Manuel Cabelguen, Ph. D., psychologue clinicien et non mathématicien formel) conçoit et assume intégralement l'architecture théorique, les hypothèses falsifiables et le plan expérimental ; des outils d'IA générative ont assisté l'implémentation logicielle du pipeline et la formalisation Lean 4, publiés en accès libre pour audit indépendant.
+- **Éthique et consentement :** Collecte anonyme auprès d'adultes majeurs consentants après approbation d'un comité d'éthique de la recherche (IRB / CER) ; rémunération équitable ($\ge 9{,}00$ £/h ou équivalent CAD/EUR).
+- **Science ouverte (TOP Niveau 3 / FAIR4RS) :** Gel horodaté sur OSF (`https://osf.io/z89sg`) **exclusivement après validation clinique formelle des vignettes (§8) par l'auteur**. Données brutes anonymisées sous `CC-BY-4.0`, code et preuves sous `AGPL-3.0-or-later`.
+- **Transparence IA :** L'auteur (Manuel Cabelguen, Ph. D., psychologue clinicien) assume intégralement la théorie, les hypothèses falsifiables, le plan expérimental et la validation clinique des vignettes ; des outils d'IA générative ont assisté l'implémentation logicielle du pipeline et la formalisation Lean 4, publiés intégralement pour audit indépendant.
 
 ---
 
-## Références Clés du Protocole
+## 8. Annexe — Scénarios verbatim non lexicalisés bilingues FR/EN *(EN ATTENTE DE VALIDATION CLINIQUE AVANT GEL OSF)*
 
+> **Statut obligatoire avant gel OSF :** `validation_status = PENDING_AUTHOR_CLINICAL_VALIDATION_BEFORE_OSF_FREEZE` (`V3 = 0`).
+> Ces 18 unités textuelles bilingues (36 textes FR/EN : 8 vignettes Rolls `2×2`, 4 scénarios P4-b, 2 amorces + 4 bifurcations P5) sont synchronisées caractère par caractère avec [`protocols/study1_vignettes.json`](./study1_vignettes.json) et contrôlées automatiquement (**0 mot d'émotion / 0 label Voie B `246`** dans `tests/test_study1_pipeline.py`, longueur 45–85 mots). Elles requièrent la **validation clinique formelle de l'auteur** avant tout gel OSF.
+
+### 8.1. Bijection `2 × 2` de Rolls (`Z = 2`, 2 variantes parallèles par cellule)
+
+#### `Rew+_A` — `Rew+` (CARTOGRAFFECT : `Désir` · Rolls original : `Joie / Désir`)
+
+- **FR :** Un appel à projets annuel vient de s'ouvrir pour financer la réalisation d'un prototype matériel que vous préparez depuis plusieurs mois. Le dossier correspond exactement aux critères techniques que vous maîtrisez, la date limite vous laisse le temps de soumettre votre candidature et le formulaire d'envoi est désormais accessible sur votre écran. Un simple clic lance immédiatement votre dépôt.
+- **EN :** An annual grant call has just opened to fund a hardware prototype you have been building for several months. Your proposal matches the exact technical specifications you know well, the deadline gives you ample time to apply, and the submission portal is open on your screen. One click immediately initiates your application.
+
+#### `Rew+_B` — `Rew+` (CARTOGRAFFECT : `Désir` · Rolls original : `Joie / Désir`)
+
+- **FR :** En passant devant la vitrine d'une librairie spécialisée, vous repérez l'unique exemplaire d'un manuel technique épuisé depuis longtemps et directement utile à votre travail en cours. Le magasin est encore ouvert, l'article figure bien en stock au tarif habituel et vous avez sur vous le moyen de paiement nécessaire. Il suffit de franchir la porte et de le demander au comptoir.
+- **EN :** Walking past a specialty bookstore window, you spot the sole copy of a long-out-of-print technical manual directly useful to your current project. The shop is still open, the item sits on the shelf at its standard price, and you carry the required payment card. All it takes is stepping inside and bringing it to the counter.
+
+#### `Rew-_A` — `Rew-` (CARTOGRAFFECT : `Colère` · Rolls original : `Colère / Tristesse`)
+
+- **FR :** Après avoir validé tous les tests requis pour obtenir une prime annuelle inscrite dans votre contrat écrit, vous constatez sur le relevé mensuel que le versement prévu n'y figure pas. Aucun motif ne vous a été communiqué alors que le règlement est contractuellement dû. Vous avez sous les yeux le numéro direct du service comptable, la procédure interne de rectification et les pièces justificatives prêtes à être transmises.
+- **EN :** After passing every requirement for an annual bonus written into your signed contract, you notice on the monthly statement that the promised payment is missing. No justification has been provided even though the sum is contractually owed. Right in front of you are the direct phone line to payroll, the formal correction form, and the signed supporting documents ready to send.
+
+#### `Rew-_B` — `Rew-` (CARTOGRAFFECT : `Colère` · Rolls original : `Colère / Tristesse`)
+
+- **FR :** Vous avez retenu et payé d'avance un créneau prioritaire dans un atelier communautaire pour terminer une fabrication avant demain matin. À votre arrivée, le responsable vous indique qu'il a attribué votre poste à quelqu'un d'autre sans vous prévenir. Votre reçu confirmé est affiché sur votre téléphone, le panneau d'horaires libres montre deux établis inutilisés et le gérant de l'établissement se tient juste derrière le comptoir.
+- **EN :** You booked and prepaid a priority slot at a community workshop to finish a build before tomorrow morning. Upon arrival, the clerk informs you that your bench was reassigned to someone else without notice. Your confirmed receipt is displayed on your phone, the booking board shows two unused workbenches nearby, and the facility manager is standing right behind the counter.
+
+#### `Pun+_A` — `Pun+` (CARTOGRAFFECT : `Dégoût` · Rolls original : `Peur`)
+
+- **FR :** Au moment où vous débouchez une bouteille d'eau conservée dans un sac de transport, vous avalez une gorgée d'un liquide épais à l'odeur âcre et fermentée avant de réaliser qu'un résidu noirâtre tapisse le goulot. La saveur rance persiste contre votre palais dans une salle d'attente où les portes sont maintenues closes et sans aucun point d'eau ni mouchoir à portée immédiate.
+- **EN :** Opening a water bottle stored in a travel bag, you swallow a mouthful of thick, sour, fermented liquid before noticing dark slime coating the rim. The rancid taste clings to the roof of your mouth inside a waiting area whose doors remain locked during maintenance, with no sink, water fountain, or napkin anywhere within reach.
+
+#### `Pun+_B` — `Pun+` (CARTOGRAFFECT : `Dégoût` · Rolls original : `Peur`)
+
+- **FR :** En vous asseyant dans le dernier compartiment d'un train bondé déjà parti, votre main et la manche de votre manteau s'appuient dans une flaque collante et odorante mêlant des restes alimentaires avariés dissimulés sous l'accoudoir. La rame est en pleine accélération entre deux gares éloignées, les toilettes sont signalées hors service et les passagers serrés vous empêchent de quitter votre siège.
+- **EN :** Sitting down in the rear car of a packed moving train, your bare hand and coat sleeve press into a sticky, pungent puddle of spoiled food debris tucked beneath the armrest. The train is accelerating between two distant stations, the onboard restroom carries an out-of-order sign, and tightly crowded aisles prevent you from leaving your seat.
+
+#### `Pun-_A` — `Pun-` (CARTOGRAFFECT : `Calme` · Rolls original : `Calme`)
+
+- **FR :** Depuis deux heures, une sirène sonore stridente liée à un test municipal résonne dans votre rue et traverse vos fenêtres à double vitrage sans que vous disposiez du moindre moyen pour l'interrompre. Sans aucune intervention de votre part, le panneau de contrôle du quartier éteint soudainement le signal. Le bruit cesse complètement, le calendrier annoncé précise que l'essai est clos et vous actualisez simplement vos plans d'après-midi.
+- **EN :** For two hours, a shrill municipal test siren has blasted along your street, penetrating your closed double-glazed windows while you hold no means whatsoever to switch it off. Without any action on your part, the city control system terminates the broadcast. The sound halts completely, the posted schedule states that the test has ended, and you simply update your afternoon agenda.
+
+#### `Pun-_B` — `Pun-` (CARTOGRAFFECT : `Calme` · Rolls original : `Calme`)
+
+- **FR :** Bloqué dans un train arrêté en rase campagne par une panne du réseau caténaire dont vous ignorez la durée, vous êtes contraint d'attendre assis dans la voiture sans aucune possibilité d'accélérer la réparation. Au bout de quarante minutes, sans démarche de votre part, l'opérateur annonce le rétablissement complet de la ligne. L'électricité revient, le convoi repart à vitesse régulière et vous ajustez votre heure d'arrivée prévue.
+- **EN :** Halted in a stalled train in open countryside by an overhead electrical failure with no stated duration, you can only remain seated inside the car without any way to speed up repairs. Forty minutes later, without any step on your part, the rail operator announces that full line voltage has been restored. Lights steady, the train resumes cruising speed, and you adjust your expected arrival window.
+
+### 8.2. Prédiction risquée P4-b (Test 1D — 2 cibles `(+X faible, −Y fort)` + 2 calibrages)
+
+#### `P4b_target_A` — `P4b_target` (`weak_X_pos_strong_Y_neg`, attendu : `V > 0`)
+
+- **FR :** Les archives municipales annoncent une modification mineure du règlement d'urbanisme confirmant que le petit sentier piétonnier situé derrière votre immeuble sera finalement maintenu en l'état pendant l'année, un détail pratique facile à intégrer dans vos trajets habituels. Parallèlement, la date de condamnation définitive du grand bassin extérieur par décision administrative irrévocable reste inchangée : aucune pétition, aucune démarche ni aucun recours citoyen ne permet de modifier ce chantier déjà voté.
+- **EN :** City archives post a minor zoning update confirming that the small footpath behind your building will remain unchanged for the coming year, a modest detail easy to incorporate into your routine walks. At the same time, the permanent shutdown of the main outdoor pool under a final municipal mandate remains completely fixed: no petition, appeal, or resident action can alter that legally settled construction plan.
+
+#### `P4b_target_B` — `P4b_target` (`weak_X_pos_strong_Y_neg`, attendu : `V > 0`)
+
+- **FR :** À la suite d'une révision mineure du règlement météorologique national, les scientifiques publient un graphique légèrement plus lisible permettant de comprendre pourquoi les marées automnales de la côte ouest varient de deux centimètres selon les cycles lunaires. En revanche, l'événement d'érosion côtière qui emporte chaque hiver la falaise inhabitée demeure strictement hors de toute portée humaine : aucun ouvrage technique ni aucune intervention locale ne peut infléchir ce phénomène géologique.
+- **EN :** Following a minor revision of the national weather dataset, researchers publish a slightly clearer chart explaining why autumn tides along the western shore shift by two centimeters across lunar cycles. Meanwhile, the seasonal coastal erosion wearing down the uninhabited cliff remains strictly beyond human reach: no engineering device or local intervention can alter or stop that geological process.
+
+#### `P4b_ctrl_neg` — `P4b_ctrl_neg` (`weak_X_neg_strong_Y_neg`, attendu : `V < 0`)
+
+- **FR :** Le relevé trimestriel de votre copropriété comporte une ligne comptable ambiguë dont l'intitulé ne correspond à aucune rubrique connue et que le syndic ne parvient pas encore à éclaircir. De plus, la coupure complète de l'ascenseur de l'immeuble imposée par l'arrêté municipal de conformité reste totalement verrouillée : aucun locataire ni aucun artisan local n'est autorisé à intervenir avant la fin de l'inspection administrative obligatoire.
+- **EN :** Your building's quarterly ledger includes one ambiguous accounting entry whose label matches no known category and which the administrator cannot yet clarify. In addition, the complete shutdown of the building elevator mandated by a municipal compliance order remains fully locked: neither tenants nor local technicians are permitted to intervene until the mandatory regulatory inspection concludes.
+
+#### `P4b_ctrl_pos` — `P4b_ctrl_pos` (`strong_X_pos_strong_Y_pos`, attendu : `V > 0`)
+
+- **FR :** Le manuel de votre atelier vous livre une explication limpide et complète sur la méthode de réglage qui vous manquait pour calibrer vos outils avec exactitude. En outre, l'ensemble du matériel, les pièces de rechange et un créneau libre de deux heures sont disposés devant vous sur l'établi : vous disposez de toute la latitude nécessaire pour exécuter et finaliser immédiatement le montage complet.
+- **EN :** Your workshop manual provides a crystal-clear, complete explanation of the calibration method you previously lacked to align your instruments precisely. Furthermore, every tool, spare component, and an uninterrupted two-hour bench slot sit ready in front of you: you hold full freedom and means to carry out and finish the entire assembly right away.
+
+### 8.3. Médiation instrumentale P5a / P5b depuis `Peur` (Test 1E — 2 jeux parallèles)
+
+#### `P5_setA` — Amorce Temps 1 (`-X` saillant, `Y ≈ 0`)
+
+- **FR :** Alors que vous rentrez chez vous tard dans la soirée, le terminal de la porte d'entrée affiche un code d'erreur inhabituel qui n'apparaît dans aucun manuel, accompagné d'un bourdonnement intermittent provenant de la cloison électrique. À cet instant précis, vous ne savez pas encore si un disjoncteur peut être réarmé ni si l'installation est devenue totalement inaccessible.
+- **EN :** Returning home late in the evening, the entry keypad displays an unusual error code absent from every manual, accompanied by an intermittent humming sound inside the electrical wall panel. At this exact moment, you do not yet know whether a breaker can be reset or whether the entire wiring system is completely sealed off.
+
+#### `P5_setA` — Bifurcation Temps 2 `P5a_Y_up` (`+Y↑`, `-X` constant → `Colère`)
+
+- **FR :** Le code d'erreur inhabituel et le bourdonnement persistent sans explication claire dans la cloison. Toutefois, vous constatez que la trappe du tableau électrique n'est pas verrouillée, que l'interrupteur principal est clairement identifié et qu'une lampe de poche ainsi qu'un levier de coupure manuelle se trouvent exactement à portée de votre main pour agir immédiatement sur le boîtier.
+- **EN :** The unusual error code and humming persist inside the wall panel with no clear explanation. However, you notice that the breaker door is unlocked, the main disconnect switch is clearly labeled, and a flashlight plus manual cutoff lever sit directly within arm's reach so you can act on the panel right away.
+
+#### `P5_setA` — Bifurcation Temps 2 `P5b_Y_down` (`-Y↓`, `-X` constant → `Dégoût` vs `Tristesse`)
+
+- **FR :** Le code d'erreur inhabituel et le bourdonnement persistent sans explication claire dans la cloison, et une fumée âcre à odeur de plastique brûlé commence à suinter le long des joints. En tentant d'atteindre le boîtier, vous constatez que la trappe est scellée par une serrure de blindage propriétaire dont vous n'avez pas la clé et qu'aucun interrupteur externe ni outil ne permet de couper le circuit.
+- **EN :** The unusual error code and humming persist inside the wall panel with no clear explanation, and acrid fumes smelling of scorched plastic begin seeping through the seams. Reaching for the enclosure, you find the door sealed by a proprietary armored lock without any key on site, and no external switch or tool allows you to shut off the circuit.
+
+#### `P5_setB` — Amorce Temps 1 (`-X` saillant, `Y ≈ 0`)
+
+- **FR :** Pendant un trajet en mer par visibilité réduite, l'écran de navigation principale indique une dérive non répertoriée et un clignotement rouge d'anomalie interne dont la cause ne correspond à aucune fiche de procédure embarquée. À cette seconde précise, vous ignorez encore si le gouvernail de secours répond ou si le navire ne peut plus être commandé depuis la passerelle.
+- **EN :** During a coastal crossing in low visibility, the primary navigation screen shows an uncharted drift vector and a blinking red system indicator that matches none of the onboard troubleshooting cards. At this exact second, you do not yet know whether the backup rudder responds or whether steering can no longer be operated from the bridge.
+
+#### `P5_setB` — Bifurcation Temps 2 `P5a_Y_up` (`+Y↑`, `-X` constant → `Colère`)
+
+- **FR :** La dérive non répertoriée et le clignotement rouge restent actifs sans explication technique claire sur l'écran principal. Cependant, la barre de secours mécanique se débloque immédiatement sous votre main, la radio VHF émet sur un canal dégagé et la carte papier annotée se trouve déployée devant vous pour corriger directement la trajectoire.
+- **EN :** The uncharted drift vector and blinking red indicator remain active on the primary screen with no clear technical explanation. However, the mechanical backup tiller releases immediately under your hand, the VHF radio transmits cleanly on an open channel, and the annotated paper chart lies spread before you to correct the course directly.
+
+#### `P5_setB` — Bifurcation Temps 2 `P5b_Y_down` (`-Y↓`, `-X` constant → `Dégoût` vs `Tristesse`)
+
+- **FR :** La dérive non répertoriée et le clignotement rouge restent actifs sans explication technique claire, tandis qu'une odeur épaisse de carburant mélangé à l'eau stagnante envahit la cabine fermée. La barre mécanique de secours demeure coincée dans sa gaine rouillée, le boîtier radio est noyé et aucun outil embarqué ne permet d'intervenir sur la commande.
+- **EN :** The uncharted drift vector and blinking red indicator remain active with no clear technical explanation, while a heavy stench of fuel mixed with stagnant bilge water fills the sealed cabin. The mechanical backup tiller stays jammed inside its rusted sleeve, the radio unit is flooded, and no tool onboard allows any action on the controls.
+
+---
+
+## Références Clés du Protocole (APA 7)
+
+- Bradley, M. M., & Lang, P. J. (1994). Measuring emotion: The Self-Assessment Manikin and the Semantic Differential. *Journal of Behavior Therapy and Experimental Psychiatry*, *25*(1), 49–59.
 - Carver, C. S., & Harmon-Jones, E. (2009). Anger is an approach-related affect: Evidence and implications. *Psychological Bulletin*, *135*(2), 183–204.
+- Chung, Y., Rabe-Hesketh, S., Dorie, V., Gelman, A., & Liu, J. (2013). A nondegenerate penalized likelihood estimator for variance parameters in multilevel models. *Psychometrika*, *78*(4), 685–709.
 - Fontaine, J. R., Scherer, K. R., Roesch, E. B., & Ellsworth, P. C. (2007). The world of emotions is not two-dimensional. *Psychological Science*, *18*(12), 1050–1057.
+- Hayes, S. C., Wilson, K. G., Gifford, E. V., Follette, V. M., & Strosahl, K. (1996). Experiential avoidance and behavioral disorders. *Journal of Consulting and Clinical Psychology*, *64*(6), 1152–1168.
+- Henseler, J., Ringle, C. M., & Sarstedt, M. (2015). A new criterion for assessing discriminant validity in variance-based structural equation modeling. *Journal of the Academy of Marketing Science*, *43*(1), 115–135.
 - Jackson, J. C., et al. (2019). Emotion semantics show both cultural variation and universal structure. *Science*, *366*(6472), 1517–1522.
+- Judd, C. M., Westfall, J., & Kenny, D. A. (2012). Treating stimuli as a random factor in social psychology. *Journal of Personality and Social Psychology*, *103*(1), 54–69.
+- Lorenzo-Seva, U., & ten Berge, J. M. F. (2006). Tucker's congruence coefficient as a meaningful index of factor similarity. *Methodology*, *2*(2), 57–64.
+- Mehrabian, A., & Russell, J. A. (1974). *An approach to environmental psychology*. MIT Press.
+- Meng, X.-L., & Wong, W. H. (1996). Simulating ratios of normalizing constants via a simple identity. *Statistica Sinica*, *6*(4), 831–860.
+- Merkle, E. C., Furr, D., & Rabe-Hesketh, S. (2019). Bayesian comparison of latent variable models: Conditional versus marginal likelihoods. *Psychometrika*, *84*(3), 802–829.
 - Mesquita, B., Boiger, M., & De Leersnyder, J. (2017). Doing emotions: The role of culture in everyday emotions. *European Review of Social Psychology*, *28*(1), 95–133.
+- Roemer, E., Schuberth, F., & Henseler, J. (2021). HTMT2–an improved criterion for assessing discriminant validity in structural equation modeling. *Industrial Management & Data Systems*, *121*(12), 2637–2650.
+- Rolls, E. T. (2005). *Emotion explained*. Oxford University Press.
 - Rolls, E. T. (2014). *Emotion and decision-making explained*. Oxford University Press.
+- Rolls, E. T. (2025). Emotion, motivation, reasoning, and how their brain systems are related. *Brain Sciences*, *15*(5), 507. https://doi.org/10.3390/brainsci15050507
 - Rothbaum, F., Weisz, J. R., & Snyder, S. S. (1982). Changing the world and changing the self: A two-process model of perceived control. *Journal of Personality and Social Psychology*, *42*(1), 5–37.
-- Rouder, J. N., Speckman, P. L., Sun, D., Morey, R. D., & Iverson, G. (2009). Bayesian $t$ tests for accepting and rejecting the null hypothesis. *Psychonomic Bulletin & Review*, *16*(2), 225–237.
+- Rouder, J. N., Speckman, P. L., Sun, D., Morey, R. D., & Iverson, G. (2009). Bayesian *t* tests for accepting and rejecting the null hypothesis. *Psychonomic Bulletin & Review*, *16*(2), 225–237.
 - Russell, J. A. (1980). A circumplex model of affect. *Journal of Personality and Social Psychology*, *39*(6), 1161–1178.
 - Schönbrodt, F. D., & Wagenmakers, E.-J. (2018). Bayes factor design analysis: Planning for compelling evidence. *Psychonomic Bulletin & Review*, *25*(1), 128–142.
+- Skinner, B. F. (1953). *Science and human behavior*. Macmillan.
+- Sykes, G. M., & Matza, D. (1957). Techniques of neutralization: A theory of delinquency. *American Sociological Review*, *22*(6), 664–670.
 - Vehtari, A., Gelman, A., & Gabry, J. (2017). Practical Bayesian model evaluation using leave-one-out cross-validation and WAIC. *Statistics and Computing*, *27*(5), 1413–1432.

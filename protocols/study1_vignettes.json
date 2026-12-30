@@ -1,0 +1,177 @@
+{
+  "schema_version": "3.1.0-study1-vignettes",
+  "spdx_license_identifier": "CC-BY-4.0",
+  "epistemic_status": "pilot_pre_registration_draft",
+  "V3_empirical_validation": 0,
+  "validation_status": "PENDING_AUTHOR_CLINICAL_VALIDATION_BEFORE_OSF_FREEZE",
+  "design_notes": {
+    "zero_emotion_words_policy": "Strict factual, situational, sensory, informational, and action-lever phrasing only. Zero Voie B 246 labels and zero emotion nouns, adjectives, verbs, or affective derivatives in FR or EN.",
+    "word_count_target": "45-85 words per vignette",
+    "rolls_pun_minus_note": "Pun- (Rolls 2005, 2014, 2025) describes autonomous external cessation of an aversive constraint under objective action limit (-Y), strictly dissociated from Skinnerian active avoidance/escape (R-).",
+    "rolls_pun_plus_note": "Pun+ describes immediate, present, inescapable exposure to a material/sensory aversive stimulus (-X, -Y) rather than a distant uncertain threat, cleanly discriminating Disgust (CARTOGRAFFECT) from Fear (Rolls original).",
+    "p4b_note": "Target vignettes combine a slight, benignly revisable informational shift (+X weak) with a massive objective inability to alter the situation (-Y strong).",
+    "p5_note": "Two Time-1 anchors establish unresolved epistemic mismatch (-X) with indeterminate action lever (Y ~ 0). Time-2 forks hold -X strictly constant while shifting the concrete lever up (+Y: P5a) or removing all levers amid persistent aversive exposure (-Y: P5b)."
+  },
+  "rolls_2x2": [
+    {
+      "id": "Rew+_A",
+      "contingency": "Rew+",
+      "expected_carto": "Désir",
+      "expected_rolls_original": [
+        "Joie",
+        "Désir"
+      ],
+      "text_fr": "Un appel à projets annuel vient de s'ouvrir pour financer la réalisation d'un prototype matériel que vous préparez depuis plusieurs mois. Le dossier correspond exactement aux critères techniques que vous maîtrisez, la date limite vous laisse le temps de soumettre votre candidature et le formulaire d'envoi est désormais accessible sur votre écran. Un simple clic lance immédiatement votre dépôt.",
+      "text_en": "An annual grant call has just opened to fund a hardware prototype you have been building for several months. Your proposal matches the exact technical specifications you know well, the deadline gives you ample time to apply, and the submission portal is open on your screen. One click immediately initiates your application."
+    },
+    {
+      "id": "Rew+_B",
+      "contingency": "Rew+",
+      "expected_carto": "Désir",
+      "expected_rolls_original": [
+        "Joie",
+        "Désir"
+      ],
+      "text_fr": "En passant devant la vitrine d'une librairie spécialisée, vous repérez l'unique exemplaire d'un manuel technique épuisé depuis longtemps et directement utile à votre travail en cours. Le magasin est encore ouvert, l'article figure bien en stock au tarif habituel et vous avez sur vous le moyen de paiement nécessaire. Il suffit de franchir la porte et de le demander au comptoir.",
+      "text_en": "Walking past a specialty bookstore window, you spot the sole copy of a long-out-of-print technical manual directly useful to your current project. The shop is still open, the item sits on the shelf at its standard price, and you carry the required payment card. All it takes is stepping inside and bringing it to the counter."
+    },
+    {
+      "id": "Rew-_A",
+      "contingency": "Rew-",
+      "expected_carto": "Colère",
+      "expected_rolls_original": [
+        "Colère",
+        "Tristesse"
+      ],
+      "text_fr": "Après avoir validé tous les tests requis pour obtenir une prime annuelle inscrite dans votre contrat écrit, vous constatez sur le relevé mensuel que le versement prévu n'y figure pas. Aucun motif ne vous a été communiqué alors que le règlement est contractuellement dû. Vous avez sous les yeux le numéro direct du service comptable, la procédure interne de rectification et les pièces justificatives prêtes à être transmises.",
+      "text_en": "After passing every requirement for an annual bonus written into your signed contract, you notice on the monthly statement that the promised payment is missing. No justification has been provided even though the sum is contractually owed. Right in front of you are the direct phone line to payroll, the formal correction form, and the signed supporting documents ready to send."
+    },
+    {
+      "id": "Rew-_B",
+      "contingency": "Rew-",
+      "expected_carto": "Colère",
+      "expected_rolls_original": [
+        "Colère",
+        "Tristesse"
+      ],
+      "text_fr": "Vous avez retenu et payé d'avance un créneau prioritaire dans un atelier communautaire pour terminer une fabrication avant demain matin. À votre arrivée, le responsable vous indique qu'il a attribué votre poste à quelqu'un d'autre sans vous prévenir. Votre reçu confirmé est affiché sur votre téléphone, le panneau d'horaires libres montre deux établis inutilisés et le gérant de l'établissement se tient juste derrière le comptoir.",
+      "text_en": "You booked and prepaid a priority slot at a community workshop to finish a build before tomorrow morning. Upon arrival, the clerk informs you that your bench was reassigned to someone else without notice. Your confirmed receipt is displayed on your phone, the booking board shows two unused workbenches nearby, and the facility manager is standing right behind the counter."
+    },
+    {
+      "id": "Pun+_A",
+      "contingency": "Pun+",
+      "expected_carto": "Dégoût",
+      "expected_rolls_original": [
+        "Peur"
+      ],
+      "text_fr": "Au moment où vous débouchez une bouteille d'eau conservée dans un sac de transport, vous avalez une gorgée d'un liquide épais à l'odeur âcre et fermentée avant de réaliser qu'un résidu noirâtre tapisse le goulot. La saveur rance persiste contre votre palais dans une salle d'attente où les portes sont maintenues closes et sans aucun point d'eau ni mouchoir à portée immédiate.",
+      "text_en": "Opening a water bottle stored in a travel bag, you swallow a mouthful of thick, sour, fermented liquid before noticing dark slime coating the rim. The rancid taste clings to the roof of your mouth inside a waiting area whose doors remain locked during maintenance, with no sink, water fountain, or napkin anywhere within reach."
+    },
+    {
+      "id": "Pun+_B",
+      "contingency": "Pun+",
+      "expected_carto": "Dégoût",
+      "expected_rolls_original": [
+        "Peur"
+      ],
+      "text_fr": "En vous asseyant dans le dernier compartiment d'un train bondé déjà parti, votre main et la manche de votre manteau s'appuient dans une flaque collante et odorante mêlant des restes alimentaires avariés dissimulés sous l'accoudoir. La rame est en pleine accélération entre deux gares éloignées, les toilettes sont signalées hors service et les passagers serrés vous empêchent de quitter votre siège.",
+      "text_en": "Sitting down in the rear car of a packed moving train, your bare hand and coat sleeve press into a sticky, pungent puddle of spoiled food debris tucked beneath the armrest. The train is accelerating between two distant stations, the onboard restroom carries an out-of-order sign, and tightly crowded aisles prevent you from leaving your seat."
+    },
+    {
+      "id": "Pun-_A",
+      "contingency": "Pun-",
+      "expected_carto": "Calme",
+      "expected_rolls_original": [
+        "Calme"
+      ],
+      "text_fr": "Depuis deux heures, une sirène sonore stridente liée à un test municipal résonne dans votre rue et traverse vos fenêtres à double vitrage sans que vous disposiez du moindre moyen pour l'interrompre. Sans aucune intervention de votre part, le panneau de contrôle du quartier éteint soudainement le signal. Le bruit cesse complètement, le calendrier annoncé précise que l'essai est clos et vous actualisez simplement vos plans d'après-midi.",
+      "text_en": "For two hours, a shrill municipal test siren has blasted along your street, penetrating your closed double-glazed windows while you hold no means whatsoever to switch it off. Without any action on your part, the city control system terminates the broadcast. The sound halts completely, the posted schedule states that the test has ended, and you simply update your afternoon agenda."
+    },
+    {
+      "id": "Pun-_B",
+      "contingency": "Pun-",
+      "expected_carto": "Calme",
+      "expected_rolls_original": [
+        "Calme"
+      ],
+      "text_fr": "Bloqué dans un train arrêté en rase campagne par une panne du réseau caténaire dont vous ignorez la durée, vous êtes contraint d'attendre assis dans la voiture sans aucune possibilité d'accélérer la réparation. Au bout de quarante minutes, sans démarche de votre part, l'opérateur annonce le rétablissement complet de la ligne. L'électricité revient, le convoi repart à vitesse régulière et vous ajustez votre heure d'arrivée prévue.",
+      "text_en": "Halted in a stalled train in open countryside by an overhead electrical failure with no stated duration, you can only remain seated inside the car without any way to speed up repairs. Forty minutes later, without any step on your part, the rail operator announces that full line voltage has been restored. Lights steady, the train resumes cruising speed, and you adjust your expected arrival window."
+    }
+  ],
+  "p4b_scenarios": [
+    {
+      "id": "P4b_target_A",
+      "condition": "P4b_target",
+      "expected_profile": "weak_X_pos_strong_Y_neg",
+      "expected_valence_sign": 1,
+      "text_fr": "Les archives municipales annoncent une modification mineure du règlement d'urbanisme confirmant que le petit sentier piétonnier situé derrière votre immeuble sera finalement maintenu en l'état pendant l'année, un détail pratique facile à intégrer dans vos trajets habituels. Parallèlement, la date de condamnation définitive du grand bassin extérieur par décision administrative irrévocable reste inchangée : aucune pétition, aucune démarche ni aucun recours citoyen ne permet de modifier ce chantier déjà voté.",
+      "text_en": "City archives post a minor zoning update confirming that the small footpath behind your building will remain unchanged for the coming year, a modest detail easy to incorporate into your routine walks. At the same time, the permanent shutdown of the main outdoor pool under a final municipal mandate remains completely fixed: no petition, appeal, or resident action can alter that legally settled construction plan."
+    },
+    {
+      "id": "P4b_target_B",
+      "condition": "P4b_target",
+      "expected_profile": "weak_X_pos_strong_Y_neg",
+      "expected_valence_sign": 1,
+      "text_fr": "À la suite d'une révision mineure du règlement météorologique national, les scientifiques publient un graphique légèrement plus lisible permettant de comprendre pourquoi les marées automnales de la côte ouest varient de deux centimètres selon les cycles lunaires. En revanche, l'événement d'érosion côtière qui emporte chaque hiver la falaise inhabitée demeure strictement hors de toute portée humaine : aucun ouvrage technique ni aucune intervention locale ne peut infléchir ce phénomène géologique.",
+      "text_en": "Following a minor revision of the national weather dataset, researchers publish a slightly clearer chart explaining why autumn tides along the western shore shift by two centimeters across lunar cycles. Meanwhile, the seasonal coastal erosion wearing down the uninhabited cliff remains strictly beyond human reach: no engineering device or local intervention can alter or stop that geological process."
+    },
+    {
+      "id": "P4b_ctrl_neg",
+      "condition": "P4b_ctrl_neg",
+      "expected_profile": "weak_X_neg_strong_Y_neg",
+      "expected_valence_sign": -1,
+      "text_fr": "Le relevé trimestriel de votre copropriété comporte une ligne comptable ambiguë dont l'intitulé ne correspond à aucune rubrique connue et que le syndic ne parvient pas encore à éclaircir. De plus, la coupure complète de l'ascenseur de l'immeuble imposée par l'arrêté municipal de conformité reste totalement verrouillée : aucun locataire ni aucun artisan local n'est autorisé à intervenir avant la fin de l'inspection administrative obligatoire.",
+      "text_en": "Your building's quarterly ledger includes one ambiguous accounting entry whose label matches no known category and which the administrator cannot yet clarify. In addition, the complete shutdown of the building elevator mandated by a municipal compliance order remains fully locked: neither tenants nor local technicians are permitted to intervene until the mandatory regulatory inspection concludes."
+    },
+    {
+      "id": "P4b_ctrl_pos",
+      "condition": "P4b_ctrl_pos",
+      "expected_profile": "strong_X_pos_strong_Y_pos",
+      "expected_valence_sign": 1,
+      "text_fr": "Le manuel de votre atelier vous livre une explication limpide et complète sur la méthode de réglage qui vous manquait pour calibrer vos outils avec exactitude. En outre, l'ensemble du matériel, les pièces de rechange et un créneau libre de deux heures sont disposés devant vous sur l'établi : vous disposez de toute la latitude nécessaire pour exécuter et finaliser immédiatement le montage complet.",
+      "text_en": "Your workshop manual provides a crystal-clear, complete explanation of the calibration method you previously lacked to align your instruments precisely. Furthermore, every tool, spare component, and an uninterrupted two-hour bench slot sit ready in front of you: you hold full freedom and means to carry out and finish the entire assembly right away."
+    }
+  ],
+  "p5_mediation": [
+    {
+      "set_id": "P5_setA",
+      "t1_anchor": {
+        "text_fr": "Alors que vous rentrez chez vous tard dans la soirée, le terminal de la porte d'entrée affiche un code d'erreur inhabituel qui n'apparaît dans aucun manuel, accompagné d'un bourdonnement intermittent provenant de la cloison électrique. À cet instant précis, vous ne savez pas encore si un disjoncteur peut être réarmé ni si l'installation est devenue totalement inaccessible.",
+        "text_en": "Returning home late in the evening, the entry keypad displays an unusual error code absent from every manual, accompanied by an intermittent humming sound inside the electrical wall panel. At this exact moment, you do not yet know whether a breaker can be reset or whether the entire wiring system is completely sealed off."
+      },
+      "t2_p5a_Y_up": {
+        "condition": "P5a_Y_up",
+        "expected_carto": "Colère",
+        "text_fr": "Le code d'erreur inhabituel et le bourdonnement persistent sans explication claire dans la cloison. Toutefois, vous constatez que la trappe du tableau électrique n'est pas verrouillée, que l'interrupteur principal est clairement identifié et qu'une lampe de poche ainsi qu'un levier de coupure manuelle se trouvent exactement à portée de votre main pour agir immédiatement sur le boîtier.",
+        "text_en": "The unusual error code and humming persist inside the wall panel with no clear explanation. However, you notice that the breaker door is unlocked, the main disconnect switch is clearly labeled, and a flashlight plus manual cutoff lever sit directly within arm's reach so you can act on the panel right away."
+      },
+      "t2_p5b_Y_down": {
+        "condition": "P5b_Y_down",
+        "expected_carto": "Dégoût",
+        "expected_rival": "Tristesse",
+        "text_fr": "Le code d'erreur inhabituel et le bourdonnement persistent sans explication claire dans la cloison, et une fumée âcre à odeur de plastique brûlé commence à suinter le long des joints. En tentant d'atteindre le boîtier, vous constatez que la trappe est scellée par une serrure de blindage propriétaire dont vous n'avez pas la clé et qu'aucun interrupteur externe ni outil ne permet de couper le circuit.",
+        "text_en": "The unusual error code and humming persist inside the wall panel with no clear explanation, and acrid fumes smelling of scorched plastic begin seeping through the seams. Reaching for the enclosure, you find the door sealed by a proprietary armored lock without any key on site, and no external switch or tool allows you to shut off the circuit."
+      }
+    },
+    {
+      "set_id": "P5_setB",
+      "t1_anchor": {
+        "text_fr": "Pendant un trajet en mer par visibilité réduite, l'écran de navigation principale indique une dérive non répertoriée et un clignotement rouge d'anomalie interne dont la cause ne correspond à aucune fiche de procédure embarquée. À cette seconde précise, vous ignorez encore si le gouvernail de secours répond ou si le navire ne peut plus être commandé depuis la passerelle.",
+        "text_en": "During a coastal crossing in low visibility, the primary navigation screen shows an uncharted drift vector and a blinking red system indicator that matches none of the onboard troubleshooting cards. At this exact second, you do not yet know whether the backup rudder responds or whether steering can no longer be operated from the bridge."
+      },
+      "t2_p5a_Y_up": {
+        "condition": "P5a_Y_up",
+        "expected_carto": "Colère",
+        "text_fr": "La dérive non répertoriée et le clignotement rouge restent actifs sans explication technique claire sur l'écran principal. Cependant, la barre de secours mécanique se débloque immédiatement sous votre main, la radio VHF émet sur un canal dégagé et la carte papier annotée se trouve déployée devant vous pour corriger directement la trajectoire.",
+        "text_en": "The uncharted drift vector and blinking red indicator remain active on the primary screen with no clear technical explanation. However, the mechanical backup tiller releases immediately under your hand, the VHF radio transmits cleanly on an open channel, and the annotated paper chart lies spread before you to correct the course directly."
+      },
+      "t2_p5b_Y_down": {
+        "condition": "P5b_Y_down",
+        "expected_carto": "Dégoût",
+        "expected_rival": "Tristesse",
+        "text_fr": "La dérive non répertoriée et le clignotement rouge restent actifs sans explication technique claire, tandis qu'une odeur épaisse de carburant mélangé à l'eau stagnante envahit la cabine fermée. La barre mécanique de secours demeure coincée dans sa gaine rouillée, le boîtier radio est noyé et aucun outil embarqué ne permet d'intervenir sur la commande.",
+        "text_en": "The uncharted drift vector and blinking red indicator remain active with no clear technical explanation, while a heavy stench of fuel mixed with stagnant bilge water fills the sealed cabin. The mechanical backup tiller stays jammed inside its rusted sleeve, the radio unit is flooded, and no tool onboard allows any action on the controls."
+      }
+    }
+  ]
+}
