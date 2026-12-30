@@ -20,7 +20,7 @@ Conformément aux arbitrages verrouillés dans [`DECISIONS_V3.md`](DECISIONS_V3.
 
 ## Audit Formel Prioritaire — [`FORMAL_AUDIT_PACK.md`](FORMAL_AUDIT_PACK.md)
 
-Pour un vérificateur mathématique indépendant, [`FORMAL_AUDIT_PACK.md`](FORMAL_AUDIT_PACK.md) fournit l'inventaire exhaustif, dédupliqué et vérifiable ligne par ligne des **148 théorèmes substantiels** (+ **21 lemmes élémentaires** isolés), des **16 + 5 = 21 déclarations** de `PredictiveEngineCanonical.lean`, ainsi que la sortie brute intégrale de `#print axioms` distinguant explicitement les preuves sans axiome, propositionnelles (`[propext, Quot.sound]`) et classiques (`[propext, Classical.choice, Quot.sound]`).
+Pour un vérificateur mathématique indépendant, [`FORMAL_AUDIT_PACK.md`](FORMAL_AUDIT_PACK.md) fournit l'inventaire exhaustif, dédupliqué et vérifiable ligne par ligne des **162 théorèmes substantiels** (+ **21 lemmes élémentaires** isolés = **183 déclarations exportées** en `v3.1.0` ; tag `v3.0.1` figé à `148/169`), des **16 + 5 = 21 déclarations** de `PredictiveEngineCanonical.lean`, ainsi que la sortie brute intégrale de `#print axioms` distinguant explicitement les preuves sans axiome, propositionnelles (`[propext, Quot.sound]`) et classiques (`[propext, Classical.choice, Quot.sound]`).
 
 > [!IMPORTANT]
 > ### Top 8 théorèmes piliers v3.0.0 (lecture prioritaire en 30 min — voir [`FORMAL_AUDIT_PACK.md`](FORMAL_AUDIT_PACK.md))
@@ -50,31 +50,31 @@ Alignée sur la section correspondante de [`docs/01-Article_Cartograffect.md`](d
 
 ---
 
-## Architecture v3.0.0 : Cœur Normatif vs Annexes Exploratoires
+## Architecture v3.1.0 (`main`) : Cœur Normatif vs Annexes Exploratoires
 
-### 1. Strate 0 — Cœur Normatif v3.0.0 (`Cartograffect/`, `python/`, `docs/01-Article_Cartograffect.md`)
+### 1. Strate 0 — Cœur Normatif v3.1.0 (`main` ; `Cartograffect/`, `python/`, `docs/01-Article_Cartograffect.md`)
 
-| Composante | Fichier / Module | Déclarations exportées | Théorèmes substantiels | Rôle normatif v3.0.0 |
+| Composante | Fichier / Module | Déclarations exportées | Théorèmes substantiels | Rôle normatif v3.1.0 |
 | :--- | :--- | :---: | :---: | :--- |
 | **Module 1** | [`Cartograffect/PredictiveEngine.lean`](Cartograffect/PredictiveEngine.lean) | 14 | **6** *(+8 aux.)* | Polarités involutives, 9 couplages `(A, C)`, hystérésis et boucle inférentielle |
-| **Module 2** | [`Cartograffect/CoreAffect.lean`](Cartograffect/CoreAffect.lean) | 37 | **32** *(+5 aux.)* | Géométrie $L_1$ ($R(Z) = 2Z - 2$), partage `apportionRay`, découplage `A ≥ 0` (Option 1A), dissipation pas-à-pas `2 → 0` (Option 2a) |
+| **Module 2** | [`Cartograffect/CoreAffect.lean`](Cartograffect/CoreAffect.lean) | 40 | **35** *(+5 aux.)* | Géométrie $L_1$ ($R(Z) = 2Z - 2$), partage `apportionRay`, découplage `A ≥ 0` (Option 1A), dissipation pas-à-pas `2 → 0` (Option 2a) |
 | **Module 3** | [`Cartograffect/AffectiveMatrix.lean`](Cartograffect/AffectiveMatrix.lean) | 22 | **19** *(+3 aux.)* | Priorité hédonique `X` (P4), antagonisme involutif par morceaux, orthogonalité `A ≥ 0`, `PhenomenologicalMapping` (activation découplée de `Y`) |
 | **Module 4** | [`Cartograffect/AffectiveTaxonomy.lean`](Cartograffect/AffectiveTaxonomy.lean) | 16 | **16** *(+0 aux.)* | Discrétisation canonique `Z ∈ {0, 1, 2}` (11 états), 9 groupes / 17 sous-secteurs neutres, `end_to_end_coherence` |
 | **Module 5** | [`Cartograffect/AffectiveDynamics.lean`](Cartograffect/AffectiveDynamics.lean) | 13 | **13** *(+0 aux.)* | Noyau inter-strates `canonicalDepthKernel`, brisure de symétrie P2 sur Charge négative (`Peur`/`Tristesse`, Option 3b), attracteurs gradués |
-| **Module 6** | [`Cartograffect/PredictiveCircuit.lean`](Cartograffect/PredictiveCircuit.lean) | 53 | **48** *(+5 aux.)* | Circuit fermé à 6 opérateurs, bijection $\Phi_{L_1}$, noyau entier `4 * scale^6`, dérive signée de Lyapunov sur `ℤ`, 5 ruptures d'ergodicité, loi unifiée |
+| **Module 6** | [`Cartograffect/PredictiveCircuit.lean`](Cartograffect/PredictiveCircuit.lean) | 64 | **59** *(+5 aux.)* | Circuit fermé à 6 opérateurs, bijection $\Phi_{L_1}$, noyau entier `4 * scale^6`, dérive signée de Lyapunov sur `ℤ`, 5 ruptures d'ergodicité, loi unifiée |
 | **Module 7** | [`Cartograffect/OperantFactorization.lean`](Cartograffect/OperantFactorization.lean) | 8 | **8** *(+0 aux.)* | Bijection $2 \times 2$ de Rolls (`Rew+`, `Rew−`, `Pun+`, `Pun−`, symétrie `Rew+ ↔ Pun+` / `Rew− ↔ Pun−`, borne stricte `Z = 2`) |
 | **Module 8** | [`Cartograffect/EndToEndBridge.lean`](Cartograffect/EndToEndBridge.lean) | 6 | **6** *(+0 aux.)* | Pont global v3.0.0 (`full_end_to_end_v3_coherence`), conformité `isValidVerticalStep2a` et cohérence terminale neutre |
-| **Total cœur normatif** | **8 modules normatifs Lean 4** | **169** | **148** *(+21 aux.)* | **`0 sorryAx`, `0 native_decide`, `0` axiome *ad hoc* — audité dans [`Cartograffect/AuditTests.lean`](Cartograffect/AuditTests.lean)** |
+| **Total cœur normatif** | **8 modules normatifs Lean 4** | **183** | **162** *(+21 aux. ; 66 privés)* | **`0 sorryAx`, `0 native_decide`, `0` axiome *ad hoc* — audité dans [`Cartograffect/AuditTests.lean`](Cartograffect/AuditTests.lean) (tag `v3.0.1` figé à `148/169`)** |
 | **Extension canonique** | [`extensions/predictive_engine/PredictiveEngineCanonical.lean`](extensions/predictive_engine/PredictiveEngineCanonical.lean) | **21** | **16** *(+5 aux.)* | Assemblage typé des boucles, pas-à-pas strict 2a (`C1..C16` + `CE1..CE5`), `0` import de `Lexicon176` |
-| **Extension cinétique (`v3.1.0`)** | [`Cartograffect/AllostaticKinetics.lean`](Cartograffect/AllostaticKinetics.lean) & [`python/test_allostatic_kinetics.py`](python/test_allostatic_kinetics.py) | **11** | **11** *(+6 tests Py)* | Option A2-β : mobilisation aiguë $M_t$ et charge allostatique cumulée bornée $L_t$ (sans rétroaction sur $\rho, \kappa$) |
-| **Extension taxonomique (`v3.1.0`)** | [`Cartograffect/TaxonomyVoieB246.lean`](Cartograffect/TaxonomyVoieB246.lean), [`extensions/tableau1b/tableau1b_data.js`](extensions/tableau1b/tableau1b_data.js) & [`tests/test_taxonomy_voie_b_246.py`](tests/test_taxonomy_voie_b_246.py) | **14** | **14** *(11 ⊂ 86 ⊂ 246)* | Chaîne contractuelle `S4-b2` (`11` Lean 4, `86` `CANON86`, `246` Voie B active ; `176` annexe, `198` Voie A dépréciée), involution, barycentre nul, clôture $D_4$, `0` corpus tiers |
-| **Moteur Python exact** | [`python/cartograffect_predictive_engine.py`](python/cartograffect_predictive_engine.py) & [`python/test_predictive_engine.py`](python/test_predictive_engine.py) | — | **11 tests** | Jumeau numérique exact en Python (Options 1A, 2a, 3b, fondation `Z = 2`, `z_max = 5` par défaut) |
+| **Extension cinétique (`v3.1.0`)** | [`Cartograffect/AllostaticKinetics.lean`](Cartograffect/AllostaticKinetics.lean) & [`python/test_allostatic_kinetics.py`](python/test_allostatic_kinetics.py) | **15** | **15** *(+7 tests Py)* | Option A2-β : mobilisation aiguë $M_t$ et charge allostatique cumulée bornée $L_t$ (sans rétroaction sur $\rho, \kappa$) |
+| **Extension taxonomique (`v3.1.0`)** | [`Cartograffect/TaxonomyVoieB246.lean`](Cartograffect/TaxonomyVoieB246.lean), [`extensions/tableau1b/tableau1b_data.js`](extensions/tableau1b/tableau1b_data.js) & [`tests/test_taxonomy_voie_b_246.py`](tests/test_taxonomy_voie_b_246.py) | **26** | **26** *(11 ⊂ 86 ⊂ 246)* | Chaîne contractuelle `S4-b2` (`11` Lean 4, `86` `CANON86`, `246` Voie B active ; `176` annexe, `198` Voie A dépréciée), involution, barycentre nul, clôture $D_4$, `0` corpus tiers |
+| **Moteur Python exact** | [`python/cartograffect_predictive_engine.py`](python/cartograffect_predictive_engine.py) & [`python/test_predictive_engine.py`](python/test_predictive_engine.py) | — | **14 tests** *(+7 tests cinétiques + 7 tests Normothymie/ESM `CANON86`)* | Jumeau numérique exact en Python (Options 1A, 2a, 3b, fondation `Z = 2`, `z_max = 5` par défaut) |
 | **Visualiseur Tableau 1b 2D/3D** | [`exports/cartograffect_tableau1b_2d3d.html`](exports/cartograffect_tableau1b_2d3d.html), [`exports/tableau1b_v3.json`](exports/tableau1b_v3.json) & [`scripts/build_tableau1b_viewer.py`](scripts/build_tableau1b_viewer.py) | — | **4 tests (`110` repères)** | Visualiseur interactif 2D (SVG) + 3D (Canvas) 100 % normatif v3.0.0 (`Z = 0..5`, 17 sous-secteurs, 8 paires conjuguées, zéro corpus tiers) |
 | **Manuscrit & Figures** | [`docs/01-Article_Cartograffect.md`](docs/01-Article_Cartograffect.md), [`docs/assets/moteur_predictif_canonique.html`](docs/assets/moteur_predictif_canonique.html), [`docs/assets/moteur_predictif_article.svg`](docs/assets/moteur_predictif_article.svg) | — | **5 prédictions (P1–P5)** | Profondeur continue `Z ∈ [0, 5]`, discrétisation canonique `Z ∈ {0, 1, 2}` |
 
-> **Transparence axiomatique (`#print axioms`) :** `84` des `169` déclarations exportées du cœur normatif mobilisent l'axiome classique standard `Classical.choice` du noyau Lean 4 (notamment via le solveur linéaire `omega`). En conséquence, **aucun théorème dépendant de `Classical.choice` n'est qualifié de « constructif »** ; la ventilation exacte (`[none]`, `[propext]`, `[propext, Quot.sound]`, `[propext, Classical.choice, Quot.sound]`) est publiée dans [`FORMAL_AUDIT_PACK.md`](FORMAL_AUDIT_PACK.md).
+> **Transparence axiomatique (`#print axioms`) :** `87` des `183` déclarations exportées du cœur normatif `v3.1.0` (`84/169` sur le tag `v3.0.1` figé) mobilisent l'axiome classique standard `Classical.choice` du noyau Lean 4 (notamment via le solveur linéaire `omega`). En conséquence, **aucun théorème dépendant de `Classical.choice` n'est qualifié de « constructif »** ; la ventilation exacte (`[none]`, `[propext]`, `[propext, Quot.sound]`, `[propext, Classical.choice, Quot.sound]`) est publiée dans [`FORMAL_AUDIT_PACK.md`](FORMAL_AUDIT_PACK.md).
 
-### 2. Annexes Exploratoires & Satellites Strate 1 (Hors Cœur Normatif v3.0.0)
+### 2. Annexes Exploratoires & Satellites Strate 1 (Hors Cœur Normatif v3.1.0)
 
 - **Annexe combinatoire 176 entrées (`Z = 0..7`) :** [`Cartograffect/Lexicon176.lean`](Cartograffect/Lexicon176.lean) et [`docs/02-Inventaire_176.md`](docs/02-Inventaire_176.md) sont classés **séparément comme annexe exploratoire hors cœur normatif** (aucun des 8 modules normatifs ni `PredictiveEngineCanonical.lean` n'importe `Lexicon176`).
 - **Purge complète des tentatives lexicales tierces sur `main` (`DIMA`, `NRC-VAD`, `FANCat`, `GRID-24`) :** Les anciens pipelines exploratoires externes (`extensions/lexicon/`, `archive/deprecated_synthetic_v2/`, `python/raw_db_consolidation/`) ainsi que l'ancienne branche dérivée tiers Base 86 ont été intégralement retirés de `main`. Seule la composante propre **Normothymie / ESM** (`CANON86`, `docs/protocole_esm_base86.md`, `python/normothymie_metrics.py`, zéro corpus tiers, zéro clause NC) est intégrée sur `main`. La traçabilité et le retrait de ces corpus sont consignés dans [`DATA_PROVENANCE.md`](DATA_PROVENANCE.md).
@@ -95,7 +95,7 @@ lake build
 lake env lean Cartograffect/AuditTests.lean
 lake env lean extensions/predictive_engine/PredictiveEngineCanonical.lean
 
-# 3. Suite unitaire du moteur prédictif Python exact (11 tests)
+# 3. Suite unitaire du moteur prédictif Python exact (14 tests unitaires + 7 tests cinétiques A2-β)
 python -m unittest discover -s python -v
 
 # 4. Visualiseur canonique Tableau 1b 2D/3D & treillis Voie B (11 ⊂ 86 ⊂ 246)
@@ -115,7 +115,7 @@ python -m unittest scripts/test_check_consistency.py -v
 
 ## Documentation Associée
 
-- **[`FORMAL_AUDIT_PACK.md`](FORMAL_AUDIT_PACK.md)** : Dossier d'audit exhaustif v3.0.0 (Top 8 piliers, 148 théorèmes substantiels / 169 exportés, 16 + 5 `PredictiveEngineCanonical`, sorties `#print axioms` brutes).
+- **[`FORMAL_AUDIT_PACK.md`](FORMAL_AUDIT_PACK.md)** : Dossier d'audit exhaustif `v3.1.0` (Top 8 piliers, 162 théorèmes substantiels / 183 exportés ; tag `v3.0.1` figé à `148/169` ; 16 + 5 `PredictiveEngineCanonical`, 15 `AllostaticKinetics`, 26 `TaxonomyVoieB246`, sorties `#print axioms` brutes).
 - **[`DECISIONS_V3.md`](DECISIONS_V3.md)** : Verrouillage des 4 arbitrages architecturaux irréversibles de la refonte v3.0.0 (Options 1A, 2a, 3b et périmètre `Z ∈ [0, 5]`).
 - **[`VALIDATION.md`](VALIDATION.md)** : Synthèse globale de vérification formelle, logicielle et computationnelle v3.0.0.
 - **[`DATA_PROVENANCE.md`](DATA_PROVENANCE.md)** : Traçabilité FAIR4RS et purge complète des corpus tiers antérieurs (`NRC-VAD`, `DIMA`, `FANCat`).
@@ -125,7 +125,7 @@ python -m unittest scripts/test_check_consistency.py -v
 - **[`docs/CONVERGENCE_MATRIX.md`](docs/CONVERGENCE_MATRIX.md)** : Matrice de gouvernance épistémique Strate 0 / Strate 1.
 - **[`extensions/in_silico/EPISTEMIC_STATUS.md`](extensions/in_silico/EPISTEMIC_STATUS.md)** : Charte Strate 1 des simulations Active Inference (`V3 = 0`).
 - **[`extensions/predictive_engine/EPISTEMIC_STATUS.md`](extensions/predictive_engine/EPISTEMIC_STATUS.md)** : Charte de l'extension formelle `PredictiveEngineCanonical.lean`.
-- **[`CHANGELOG.md`](CHANGELOG.md)** & **[`manifest.json`](manifest.json)** : Historique SemVer (`3.0.0`) et carte de traçabilité machine-lisible.
+- **[`CHANGELOG.md`](CHANGELOG.md)** & **[`manifest.json`](manifest.json)** : Historique SemVer (`3.1.0`) et carte de traçabilité machine-lisible.
 
 ---
 

@@ -30,7 +30,7 @@ Ce dossier d'audit recense de manière **exhaustive, dédupliquée et vérifiabl
 
 ### Décompte exact et dédupliqué (Cœur normatif `Cartograffect/` — 8 modules, `v3.1.0` Lot 2)
 
-Sur `main` (`v3.1.0` ; le tag `v3.0.1` `d4bda0d` reste figé à `148/169`), les **183 déclarations `theorem` exportées** par les 8 modules du cœur normatif (`Cartograffect/AuditTests.lean` ; la branche `main` `v3.0.1` reste figée à `148/169`) sont scindées explicitement entre :
+Sur `main` (`v3.1.0` ; le tag `v3.0.1` `d4bda0d` reste figé à `148/169`), les **183 déclarations `theorem` exportées** par les 8 modules du cœur normatif (`Cartograffect/AuditTests.lean`) sont scindées explicitement entre :
 1. **162 théorèmes substantiels non triviaux** (`148` initiaux en Section 2 + `14` ajouts Lot 2 en Section 7.3) ;
 2. **21 lemmes élémentaires de définition, de cardinalité finie ou de projection de champs** (isolés à part en Section 3 afin de ne gonfler aucun décompte).
 
@@ -550,7 +550,7 @@ Conformément aux arbitrages `Q1`–`Q3` (`DECISIONS_V3.md`), les 8 modules norm
 | A10 | `Cartograffect/AllostaticKinetics.lean:341` | `veille_recovery_monotone` | Monotonie de la récupération tonique à `Veille` | `[propext, Classical.choice, Quot.sound]` |
 | A11 | `Cartograffect/AllostaticKinetics.lean:349` | `active_resolution_beats_passive_on_load` | Avantage strict de la résolution active sur l'extinction passive sur `L_{t+1}` | `[propext, Classical.choice, Quot.sound]` |
 
-### 7.2. `Cartograffect/TaxonomyVoieB246.lean` — Chaîne `S4-b2` `11 ⊂ 86 ⊂ 246` (`14` déclarations exportées)
+### 7.2. `Cartograffect/TaxonomyVoieB246.lean` — Chaîne `S4-b2` `11 ⊂ 86 ⊂ 246` (`14` déclarations initiales, portées à `26` en §7.3)
 
 Auto-généré de manière déterministe depuis `extensions/tableau1b/tableau1b_data.js` (resynchronisé depuis `01_SITE_WEB/js/tableau1b_data.js`, `Audace` en `Z = 3 (2, 0)`, zéro corpus tiers, zéro clause NC, zéro duplication JSON dans `exports/`) :
 
@@ -571,7 +571,7 @@ Auto-généré de manière déterministe depuis `extensions/tableau1b/tableau1b_
 | B13 | `Cartograffect/TaxonomyVoieB246.lean:569` | `labels_voieB_card` | Cardinalité exacte des libellés (`246`) | `[propext, Quot.sound]` |
 | B14 | `Cartograffect/TaxonomyVoieB246.lean:578` | `labels_voieB_unique` | Unicité deux à deux des `246` libellés (`Nodup`, témoin trié sans `native_decide`) | `[propext, Classical.choice, Quot.sound]` |
 
-### 7.3. Ajouts Lot 2 (`v3.1.0`, branche `feat/v3.1-option-a2-kinetics` ; `0 sorry`, `0 native_decide`)
+### 7.3. Ajouts Lot 2 (`v3.1.0`, fusionnés sur `main` via PR #15 ; `0 sorry`, `0 native_decide`)
 
 `30` nouvelles déclarations publiques vérifiées par `#print axioms` (`Cartograffect/AuditTests.lean`) : `3` dans `CoreAffect` (`37 → 40`), `11` dans `PredictiveCircuit` (`53 → 64`), `4` dans `AllostaticKinetics` (`11 → 15`), `12` dans `TaxonomyVoieB246` (`14 → 26`). Le tag `v3.0.1` (`d4bda0d`) conserve ses 8 modules cœur figés à `148/169`.
 
