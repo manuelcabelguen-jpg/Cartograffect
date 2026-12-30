@@ -405,6 +405,36 @@ class TestCheckConsistencyGuardrails(unittest.TestCase):
             )
             self._assert_check_fails_on_category(repo, "zero_leak_zenodo_hygiene")
 
+    def test_fault_purged_pipeline_empty_shell_fails_without_contradictory_ok(self) -> None:
+        """Vérifie qu'un dossier purgé (même vide ou avec sous-dossier vide) échoue sans cat.ok contradictoire."""
+        ok_marker = "0 ancien pipeline DIMA/NRC/FAN"
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = _make_temp_repo(Path(tmp))
+            (repo / "python/raw_db_consolidation").mkdir(parents=True, exist_ok=True)
+            (repo / "extensions/lexicon/docs").mkdir(parents=True, exist_ok=True)
+
+            proc = _run_script(CHECK_SCRIPT, "--strict", "--json", "--root", str(repo))
+            self.assertEqual(proc.returncode, 1, f"STDOUT:\n{proc.stdout}\nSTDERR:\n{proc.stderr}")
+            report = json.loads(proc.stdout)
+            self.assertEqual(report["status"], "FAIL")
+            by_key = {cat["key"]: cat for cat in report["categories"]}
+            strate0 = by_key["strate0_integrity"]
+            self.assertFalse(strate0["passed"])
+            self.assertIn("Ancien pipeline lexical purgé encore présent : extensions/lexicon", strate0["errors"])
+            self.assertIn("Ancien pipeline lexical purgé encore présent : python/raw_db_consolidation", strate0["errors"])
+            self.assertFalse(
+                any(ok_marker in chk for chk in strate0["checks"]),
+                f"Message cat.ok contradictoire émis malgré l'échec : {strate0['checks']}",
+            )
+
+            shutil.rmtree(repo / "python/raw_db_consolidation")
+            shutil.rmtree(repo / "extensions/lexicon")
+            proc_clean = _run_script(CHECK_SCRIPT, "--strict", "--json", "--root", str(repo))
+            self.assertEqual(proc_clean.returncode, 0, f"STDOUT:\n{proc_clean.stdout}\nSTDERR:\n{proc_clean.stderr}")
+            clean_report = json.loads(proc_clean.stdout)
+            clean_strate0 = {cat["key"]: cat for cat in clean_report["categories"]}["strate0_integrity"]
+            self.assertEqual(sum(1 for chk in clean_strate0["checks"] if ok_marker in chk), 1)
+
 
 if __name__ == "__main__":
     unittest.main()

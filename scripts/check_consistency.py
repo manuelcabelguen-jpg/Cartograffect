@@ -2,13 +2,13 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 """
 Garde-fou automatisé de cohérence scientifique, formelle, juridique (OSI/FAIR4RS)
-et d'archivage pour le compendium CARTOGRAFFECT v3.0.0 (Strate 0 / Strate 1).
+et d'archivage pour le compendium CARTOGRAFFECT v3.1.0 (Strate 0 / Strate 1).
 
 Vérifie les 7 groupes d'invariants sans aucune dépendance externe
 (bibliothèque standard Python 3.10+ uniquement) :
-  1. version_parity               — Parité stricte de VERSION (3.0.0) à travers le compendium
+  1. version_parity               — Parité stricte de VERSION (3.1.0) à travers le compendium
   2. strate0_integrity            — Compteurs v3.1.0 (8 modules normatifs, 162 th. substantiels / 183 exportés,
-                                    8 piliers, PredictiveEngineCanonical 16+5=21, 14 tests Python ; main v3.0.1 figé à 148/169),
+                                    8 piliers, PredictiveEngineCanonical 16+5=21, 14 tests Python ; tag v3.0.1 figé à 148/169),
                                     0 sorry / 0 native_decide / 0 computeActivation, isolation de Lexicon176.lean,
                                     et contrôle lecture seule 0 trou des suites archivées v2.1
   3. zenodo_cff_spdx              — Séparation physique OSI (AGPL-3.0-or-later code) / CC-BY-4.0 (docs & tables),
@@ -580,7 +580,7 @@ def _check_version_parity(
             )
         else:
             ms_ver = raw_ms_ver
-            cat.ok(f"manifest.json manuscript.version = {ms_ver} (major.minor aligné avec VERSION={version})")
+            cat.ok(f"manifest.json manuscript.version = {ms_ver} (majeur aligné avec VERSION={version})")
 
     if cff_path.is_file():
         _, cff_pref = _extract_cff_versions(_read_text(cff_path))
@@ -646,7 +646,7 @@ def _check_strate0_integrity(
 ) -> CategoryResult:
     cat = CategoryResult(
         "strate0_integrity",
-        "2. Intégrité cryptographique et formelle v3.0.0 (Lean 4 référence unique)",
+        "2. Intégrité cryptographique et formelle v3.1.0 (Lean 4 référence unique)",
     )
 
     audit_pack = root / "FORMAL_AUDIT_PACK.md"
@@ -756,14 +756,22 @@ def _check_strate0_integrity(
     else:
         cat.ok("0 doublon Lexicon176.lean hors Cartograffect/")
 
-    for retired in (
+    retired_dirs = (
         "extensions/lexicon",
         "archive/deprecated_synthetic_v2",
         "python/raw_db_consolidation",
-    ):
-        if (root / retired).exists() and any((root / retired).rglob("*")):
+    )
+    present_retired: list[str] = [
+        retired
+        for retired in retired_dirs
+        if (root / retired).exists()
+        or any(rel == retired or rel.startswith(retired + "/") for rel in tracked_files)
+    ]
+    if present_retired:
+        for retired in present_retired:
             cat.fail(f"Ancien pipeline lexical purgé encore présent : {retired}")
-    cat.ok("0 ancien pipeline DIMA/NRC/FAN (extensions/lexicon, archive, raw_db_consolidation)")
+    else:
+        cat.ok("0 ancien pipeline DIMA/NRC/FAN (extensions/lexicon, archive, raw_db_consolidation)")
 
     # Audit statique Lean 4 actif hors commentaires et littéraux
     lean_suites: list[tuple[str, list[Path]]] = [
@@ -1118,9 +1126,9 @@ def _check_epistemic_compartmentalization(root: Path) -> CategoryResult:
             if pattern.search(txt):
                 obsolete_hits.append(f"{doc_rel} ({label})")
     if obsolete_hits:
-        cat.fail(f"Motifs obsolètes détectés dans la documentation v3.0.0 : {obsolete_hits}")
+        cat.fail(f"Motifs obsolètes détectés dans la documentation v3.1.0 : {obsolete_hits}")
     else:
-        cat.ok("0 motif obsolète (modèle LLM invalide / épithète constructif / fonction retirée) dans les docs v3.0.0")
+        cat.ok("0 motif obsolète (modèle LLM invalide / épithète constructif / fonction retirée) dans les docs v3.1.0")
 
     return cat
 
@@ -1491,7 +1499,7 @@ def _print_human_report(report: dict[str, Any]) -> None:
 def main(argv: list[str] | None = None) -> int:
     _configure_stdio()
     parser = argparse.ArgumentParser(
-        description="Vérifie les 7 groupes d'invariants du compendium CARTOGRAFFECT v3.0.0."
+        description="Vérifie les 7 groupes d'invariants du compendium CARTOGRAFFECT v3.1.0."
     )
     parser.add_argument(
         "--strict",
