@@ -30,8 +30,8 @@ jobs:
       - name: Check Tableau 1b 2D/3D explorer parity & determinism
         run: python scripts/build_tableau1b_viewer.py --check
 
-      - name: Install pytest
-        run: python -m pip install --upgrade pip && pip install pytest
+      - name: Install pytest & NumPy
+        run: python -m pip install --upgrade pip && pip install pytest "numpy>=1.24"
 
       - name: Run unit tests (Tableau 1b & taxonomy)
         run: pytest tests -v
